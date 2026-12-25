@@ -1,0 +1,1497 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在英国的一年 · 2024—2025</title>
+<style>
+@page { size: A4 landscape; margin: 0; }  /* 打印边距由 .page 缩放控制，见 @media print */
+* { box-sizing: border-box; }
+html,body { margin:0; padding:0; }
+:root {
+  --paper:#F5F2EB; --ink:#23211D; --mute:#8A857A; --line:#D8D2C6;
+  --deep:#1F3A34; --deep2:#162B26; --gold:#B5894C; --gold-l:#D9C29B;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;
+  --serif:"Songti SC","Noto Serif SC","STSong",Georgia,"Times New Roman",serif;
+}
+body { background:#DCD8CF; color:var(--ink); font-family:var(--sans); }
+.book { display:flex; flex-direction:column; align-items:center; padding:26px 0 60px; gap:24px; }
+.page { width:1123px; height:794px; background:var(--paper); position:relative;
+  box-shadow:0 3px 22px rgba(0,0,0,.13); overflow:hidden; flex:none; }
+.page img { display:block; width:100%; height:100%; object-fit:cover; }
+
+.chrome { position:absolute; left:40px; right:40px; bottom:26px; display:flex;
+  justify-content:space-between; align-items:center; font:10px var(--sans);
+  letter-spacing:.16em; color:var(--mute); border-top:1px solid var(--line); padding-top:9px; }
+.ch-pg { font-family:var(--serif); letter-spacing:.1em; }
+
+.cover { background:var(--deep2); }
+.cover-bg { position:absolute; inset:0; }
+.cover-veil { position:absolute; inset:0; background:linear-gradient(100deg,
+  rgba(18,38,33,.94) 0%,rgba(18,38,33,.78) 42%,rgba(18,38,33,.22) 78%,rgba(18,38,33,.10) 100%); }
+.cover-frame { position:absolute; inset:26px; border:1px solid rgba(217,194,155,.45); }
+.cover-txt { position:absolute; left:78px; top:0; bottom:0; display:flex; flex-direction:column;
+  justify-content:center; color:#F5F2EB; }
+.cover-kicker { font:11px var(--sans); letter-spacing:.42em; color:var(--gold-l); }
+.cover-title { font:400 78px/1.15 var(--serif); letter-spacing:.22em; margin:26px 0 0; text-shadow:0 2px 20px rgba(0,0,0,.25); }
+.cover-rule { width:70px; height:2px; background:var(--gold); margin:34px 0 22px; }
+.cover-sub { font:16px var(--serif); letter-spacing:.18em; color:#E8E1D4; }
+.cover-foot { position:absolute; bottom:52px; font:11px var(--sans); letter-spacing:.24em; color:var(--gold-l); }
+
+.toc { display:flex; padding:54px 0 0; }
+.toc-left { width:65%; padding:0 0 0 62px; }
+.toc-kicker { font:11px var(--sans); letter-spacing:.34em; color:var(--gold); }
+.toc-h { font:400 36px var(--serif); letter-spacing:.1em; margin:16px 0 0; }
+.toc-line { width:54px; height:2px; background:var(--gold); margin:22px 0 18px; }
+.toc-row { display:flex; align-items:baseline; gap:16px; padding:14px 0; border-bottom:1px solid var(--line); }
+.toc-num { font:400 26px var(--serif); color:var(--deep); width:40px; flex:none; }
+.toc-main { display:flex; flex-direction:column; gap:3px; }
+.toc-title { font:17px var(--serif); letter-spacing:.06em; }
+.toc-range { font:10px var(--sans); letter-spacing:.12em; color:var(--mute); }
+.toc-dots { flex:1; border-bottom:1px dotted var(--line); transform:translateY(-4px); }
+.toc-cnt { font:10px var(--sans); color:var(--mute); letter-spacing:.08em; }
+.toc-pg { font:400 18px var(--serif); color:var(--gold); width:34px; text-align:right; }
+.toc-right { width:35%; padding:0 40px 54px 30px; position:relative; }
+.toc-right img { height:100%; }
+.toc-side-cap { position:absolute; right:40px; bottom:68px; color:#fff; font:11px var(--serif);
+  letter-spacing:.24em; text-shadow:0 1px 8px rgba(0,0,0,.6); }
+
+.chapter { background:var(--deep2); }
+.chp-bg { position:absolute; inset:0; }
+.chp-veil { position:absolute; inset:0; background:linear-gradient(95deg,
+  rgba(18,38,33,.95) 0%,rgba(18,38,33,.80) 45%,rgba(18,38,33,.25) 100%); }
+.chp-txt { position:absolute; left:74px; top:0; bottom:0; display:flex; flex-direction:column;
+  justify-content:center; color:#F5F2EB; }
+.chp-kicker { font:11px var(--sans); letter-spacing:.42em; color:var(--gold-l); }
+.chp-num { font:400 130px/.9 var(--serif); color:rgba(217,194,155,.28); margin:14px 0 -6px -6px; }
+.chp-title { font:400 46px var(--serif); letter-spacing:.12em; }
+.chp-rule { width:62px; height:2px; background:var(--gold); margin:28px 0 18px; }
+.chp-meta { font:12px var(--sans); letter-spacing:.16em; color:var(--gold-l); }
+.chapter .chrome { color:rgba(245,242,235,.6); border-color:rgba(217,194,155,.3); }
+
+.closing { background:var(--deep2); }
+.close-bg { position:absolute; inset:0; }
+.close-veil { position:absolute; inset:0; background:linear-gradient(100deg,
+  rgba(18,38,33,.92) 0%,rgba(18,38,33,.78) 42%,rgba(18,38,33,.22) 78%,rgba(18,38,33,.08) 100%); }
+.close-frame { position:absolute; inset:26px; border:1px solid rgba(217,194,155,.45); z-index:2; }
+.close-txt { position:absolute; left:78px; right:0; bottom:74px; text-align:left; color:#F5F2EB; z-index:1; }
+.close-kicker { font:11px var(--sans); letter-spacing:.42em; color:var(--gold-l); }
+.close-lead { font:400 48px var(--serif); letter-spacing:.22em; margin:20px 0 0; }
+.close-title { font:300 22px var(--serif); letter-spacing:.42em; color:#E8D8B8; margin:12px 0 0; opacity:.9; }
+.close-rule { width:60px; height:2px; background:var(--gold); margin:26px 0 16px; }
+.close-meta { font:11px var(--sans); letter-spacing:.22em; color:var(--gold-l); }
+
+.inner { position:absolute; left:40px; right:40px; top:26px; bottom:54px; display:flex; }
+.cap { display:flex; flex-direction:column; align-items:center; text-align:center; gap:1px; margin-top:2px; }
+.cap-meta { font:600 11px var(--sans); letter-spacing:.06em; color:var(--deep); }
+.cap-desc { font:12px/1.45 var(--sans); color:#5C5850; letter-spacing:.02em; }
+.cap.big .cap-desc { font:13px/1.6 var(--sans); color:#4A463F; }
+
+.hero-full { flex-direction:column; }
+.hero-full-photo { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.hero-full-photo img { width:100%; height:100%; object-fit:contain; }
+.hero-full-cap { padding:0 4px; }
+
+.hero-wide { gap:30px; align-items:stretch; }
+.hero-wide-photo { flex:1; min-width:0; display:flex; align-items:center; }
+.hero-wide-photo img { width:100%; height:100%; object-fit:contain; }
+.hero-wide-side { width:250px; flex:none; display:flex; flex-direction:column; justify-content:center;
+  border-left:1px solid var(--line); padding-left:28px; }
+.hw-kicker { font:11px var(--sans); letter-spacing:.16em; color:var(--gold); }
+.hw-date { font:400 30px var(--serif); color:var(--deep); margin-top:10px; }
+.hw-rule { width:44px; height:2px; background:var(--gold); margin:18px 0 6px; }
+
+/* 横图横向并排（4:3 横图铺满宽度，不缩窄） */
+.duo-h, .trio-h { align-items:stretch; gap:20px; }
+.hcard { flex:1; min-width:0; display:flex; flex-direction:column; }
+.hcard-photo { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.hcard-photo img { width:100%; height:100%; object-fit:contain; }
+.hcard .cap { margin-top:2px; }
+.trio-h .cap-desc { font-size:11px; line-height:1.4; }
+
+.vcard { flex:1; min-width:0; display:flex; flex-direction:column; }
+.vcard + .vcard { margin-left:24px; }
+.vcard-photo { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.vcard-photo img { width:100%; height:100%; object-fit:contain; }
+.vcard.t + .vcard.t { margin-left:16px; }
+.vcard.t .cap-desc { font-size:11px; line-height:1.4; }
+.vcard.t .cap { margin-top:2px; }
+
+.feat { gap:34px; align-items:stretch; }
+.feat-photo { flex:1; min-width:0; display:flex; align-items:center; justify-content:center; }
+.feat-photo img { width:100%; height:100%; object-fit:contain; }
+.feat-side { width:300px; flex:none; display:flex; flex-direction:column; justify-content:center;
+  border-left:1px solid var(--line); padding-left:32px; }
+.feat-kicker { font:11px var(--sans); letter-spacing:.16em; color:var(--gold); }
+.feat-date { font:400 34px var(--serif); color:var(--deep); margin-top:12px; }
+.feat-rule { width:48px; height:2px; background:var(--gold); margin:20px 0 8px; }
+
+/* 2 张横竖混排，按原顺序左右 */
+.row-mix2 { gap:24px; align-items:stretch; }
+.rmix { flex:1; min-width:0; display:flex; flex-direction:column; }
+.rmix > img { flex:1; min-height:0; object-fit:contain; }
+.rmix-cap { padding:0 2px; }
+
+/* 3 张混合（严格保序） */
+.mix-3 { gap:16px; align-items:stretch; }
+.mix-3.m3-col { flex-direction:column; }
+.mix-3.m3-row { flex-direction:row; }
+.mix-3 > * { min-width:0; min-height:0; }
+.m3-top { flex:1.15; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.m3-top > img { width:100%; flex:1; min-height:0; object-fit:contain; }
+.m3-cap { width:100%; padding:0 4px; }
+.m3-bot { flex:1; display:flex; gap:22px; }
+.m3-bot .vcard { flex:1; min-width:0; display:flex; flex-direction:column; }
+.m3-bot .vcard-photo { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.m3-bot .vcard-photo img { width:100%; height:100%; object-fit:contain; }
+.m3-left { flex:1; display:flex; flex-direction:column; }
+.m3-left .vcard { flex:1; min-height:0; display:flex; flex-direction:column; }
+.m3-left .vcard-photo { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.m3-left .vcard-photo img { width:100%; height:100%; object-fit:contain; }
+.m3-right { flex:1.4; display:flex; flex-direction:column; gap:10px; }
+.m3-right .vcard { flex:1; min-height:0; display:flex; flex-direction:column; }
+.m3-right .vcard-photo { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+.m3-right .vcard-photo img { width:100%; height:100%; object-fit:contain; }
+.vcard.s .cap-desc { font-size:11px; line-height:1.4; }
+.vcard.s .cap { margin-top:2px; }
+
+.nav { position:fixed; right:18px; top:50%; transform:translateY(-50%); z-index:99;
+  background:rgba(31,58,52,.94); color:#F5F2EB; border-radius:10px; padding:12px 10px;
+  box-shadow:0 6px 24px rgba(0,0,0,.25); display:flex; flex-direction:column; gap:6px; }
+.nav button { background:none; border:none; color:#E8E1D4; cursor:pointer; font:12px var(--sans);
+  padding:6px 9px; border-radius:6px; letter-spacing:.04em; text-align:left; }
+.nav button:hover { background:rgba(217,194,155,.2); }
+.nav .nav-hd { background:none; border:none; color:var(--gold-l); cursor:pointer;
+  font:10px var(--sans); letter-spacing:.2em; display:flex; align-items:center;
+  justify-content:space-between; gap:14px; width:100%; padding:4px 9px 6px; }
+.nav .nav-hd:hover { background:rgba(217,194,155,.2); }
+.nav .nav-hd .nav-arrow { font-size:15px; line-height:1; letter-spacing:0; }
+.nav .nav-body { display:flex; flex-direction:column; gap:6px; }
+.nav.collapsed { padding:6px 6px; }
+.nav.collapsed .nav-body { display:none; }
+.nav.collapsed .nav-hd { padding:4px 6px; }
+.nav .nav-pg { font:400 13px var(--serif); color:var(--gold-l); text-align:center; padding-top:4px;
+  border-top:1px solid rgba(217,194,155,.25); margin-top:4px; }
+
+@media print {
+  body { background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .book { padding:0; gap:0; zoom:1!important; }
+  .page { margin:0; box-shadow:none; page-break-after:always; break-after:page;
+    break-inside:avoid; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .page:last-child { page-break-after:auto; }
+  .nav { display:none!important; }
+}
+</style></head><body>
+<div class="book">
+<section class="page cover" data-p="1">
+        <div class="cover-bg"><img class="" data-no="007" src="assets/007_2024-10-11.jpg" alt="10.11 诺丁汉：运河上的桥，水面映着桥和白云。" loading="lazy" ></div>
+        <div class="cover-veil"></div>
+        <div class="cover-frame"></div>
+        <div class="cover-txt">
+          <div class="cover-kicker">A YEAR IN BRITAIN · 2024 — 2025</div>
+          <div class="cover-title">在英国的一年</div>
+          <div class="cover-rule"></div>
+          <div class="cover-sub">一百四十八张，从初雪到白崖</div>
+          <div class="cover-foot">2024.09 &nbsp;·&nbsp; 诺丁汉 &nbsp;·&nbsp; 2025.09</div>
+        </div></section>
+<section class="page toc" data-p="2">
+        <div class="toc-left">
+          <div class="toc-kicker">CONTENTS · 目录</div>
+          <div class="toc-h">这一年，走过的路</div>
+          <div class="toc-line"></div>
+          <div class="toc-row"><span class="toc-num">01</span><div class="toc-main"><span class="toc-title">2024年9—11月</span><span class="toc-range">2024-09-24 — 2024-11-20</span></div><span class="toc-dots"></span><span class="toc-cnt">23 张</span><span class="toc-pg">003</span></div><div class="toc-row"><span class="toc-num">02</span><div class="toc-main"><span class="toc-title">2024年12月—2025年2月</span><span class="toc-range">2024-12-20 — 2025-02-27</span></div><span class="toc-dots"></span><span class="toc-cnt">33 张</span><span class="toc-pg">013</span></div><div class="toc-row"><span class="toc-num">03</span><div class="toc-main"><span class="toc-title">2025年3—5月</span><span class="toc-range">2025-03-08 — 2025-05-30</span></div><span class="toc-dots"></span><span class="toc-cnt">31 张</span><span class="toc-pg">030</span></div><div class="toc-row"><span class="toc-num">04</span><div class="toc-main"><span class="toc-title">2025年6—7月</span><span class="toc-range">2025-06-13 — 2025-07-31</span></div><span class="toc-dots"></span><span class="toc-cnt">16 张</span><span class="toc-pg">044</span></div><div class="toc-row"><span class="toc-num">05</span><div class="toc-main"><span class="toc-title">2025年8月</span><span class="toc-range">2025-08-02 — 2025-08-27</span></div><span class="toc-dots"></span><span class="toc-cnt">15 张</span><span class="toc-pg">052</span></div><div class="toc-row"><span class="toc-num">06</span><div class="toc-main"><span class="toc-title">2025年9月</span><span class="toc-range">2025-09-13 — 2025-09-21</span></div><span class="toc-dots"></span><span class="toc-cnt">30 张</span><span class="toc-pg">060</span></div>
+        </div>
+        <div class="toc-right"><img class="" data-no="048" src="assets/048_2025-01-05.jpg" alt="1.5 黑山：戴头盔的两个人自拍，头盔上贴着贴纸。" loading="lazy" ><div class="toc-side-cap">2024 — 2025</div></div>
+        <div class="chrome"><span class="ch-name"></span><span class="ch-pg">002 / 074</span></div></section>
+<section class="page chapter" data-p="3">
+        <div class="chp-bg"><img class="" data-no="001" src="assets/001_2024-09-24.jpg" alt="9.24 希思罗：夜里落地的房间，蓝色沙发床、行李箱，窗帘拉着。" loading="lazy" ></div>
+        <div class="chp-veil"></div>
+        <div class="chp-txt">
+          <div class="chp-kicker">CHAPTER 01</div>
+          <div class="chp-num">01</div>
+          <div class="chp-title">2024年9—11月</div>
+          <div class="chp-rule"></div>
+          <div class="chp-meta">2024-09-24 — 2024-11-20 &nbsp;·&nbsp; 23 张</div>
+        </div>
+        <div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">003 / 074</span></div></section>
+<section class="page" data-p="4"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="001" src="assets/001_2024-09-24.jpg" alt="9.24 希思罗：夜里落地的房间，蓝色沙发床、行李箱，窗帘拉着。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="001"><span class="cap-meta">9.24 希思罗</span><span class="cap-desc">夜里落地的房间，蓝色沙发床、行李箱，窗帘拉着。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="002" src="assets/002_2024-09-24.jpg" alt="9.24 诺丁汉：草地上立着红色的 NOTTINGHAM 标牌，前面是斑马线，天很蓝。" loading="lazy" ></div><div class="cap" data-no="002"><span class="cap-meta">9.24 诺丁汉</span><span class="cap-desc">草地上立着红色的 NOTTINGHAM 标牌，前面是斑马线，天很蓝。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="003" src="assets/003_2024-09-24.jpg" alt="9.24 诺丁汉：厨房和餐厅，一张木桌配蓝椅子，橱柜是深色的。" loading="lazy" ></div><div class="cap" data-no="003"><span class="cap-meta">9.24 诺丁汉</span><span class="cap-desc">厨房和餐厅，一张木桌配蓝椅子，橱柜是深色的。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">004 / 074</span></div></section>
+<section class="page" data-p="5"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="004" src="assets/004_2024-09-25.jpg" alt="9.25 诺丁汉：仰看一座圆顶建筑，穹顶和立柱，天上有云。" loading="lazy" ></div><div class="cap" data-no="004"><span class="cap-meta">9.25 诺丁汉</span><span class="cap-desc">仰看一座圆顶建筑，穹顶和立柱，天上有云。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="005" src="assets/005_2024-09-28.jpg" alt="9.28 诺丁汉：Wollaton Hall 立在草坡上，蓝天白云，草坪上有几个人。" loading="lazy" ></div><div class="cap" data-no="005"><span class="cap-meta">9.28 诺丁汉</span><span class="cap-desc">Wollaton Hall 立在草坡上，蓝天白云，草坪上有几个人。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="006" src="assets/006_2024-10-06.jpg" alt="10.6 诺丁汉：一面彩色涂鸦墙前，小孩坐在玩具车上。" loading="lazy" ></div><div class="cap" data-no="006"><span class="cap-meta">10.6 诺丁汉</span><span class="cap-desc">一面彩色涂鸦墙前，小孩坐在玩具车上。</span></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">005 / 074</span></div></section>
+<section class="page" data-p="6"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="007" src="assets/007_2024-10-11.jpg" alt="10.11 诺丁汉：运河上的桥，水面映着桥和白云。" loading="lazy" ></div><div class="cap" data-no="007"><span class="cap-meta">10.11 诺丁汉</span><span class="cap-desc">运河上的桥，水面映着桥和白云。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="008" src="assets/008_2024-10-12.jpg" alt="10.12 诺丁汉：红砖教堂的尖塔，从下往上拍，背景是蓝天。" loading="lazy" ></div><div class="cap" data-no="008"><span class="cap-meta">10.12 诺丁汉</span><span class="cap-desc">红砖教堂的尖塔，从下往上拍，背景是蓝天。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="009" src="assets/009_2024-10-12.jpg" alt="10.12 诺丁汉：一座圆顶钟楼，指针看得清，天很蓝。" loading="lazy" ></div><div class="cap" data-no="009"><span class="cap-meta">10.12 诺丁汉</span><span class="cap-desc">一座圆顶钟楼，指针看得清，天很蓝。</span></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">006 / 074</span></div></section>
+<section class="page" data-p="7"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="010" src="assets/010_2024-10-23.jpg" alt="10.23 伯明翰：夜里的街道，店面亮着灯，一辆车从门前驶过。" loading="lazy" ></div><div class="cap" data-no="010"><span class="cap-meta">10.23 伯明翰</span><span class="cap-desc">夜里的街道，店面亮着灯，一辆车从门前驶过。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="011" src="assets/011_2024-10-26.jpg" alt="10.26 诺丁汉：街边一棵黄叶大树，后面是红砖房和花坛。" loading="lazy" ></div><div class="cap" data-no="011"><span class="cap-meta">10.26 诺丁汉</span><span class="cap-desc">街边一棵黄叶大树，后面是红砖房和花坛。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="012" src="assets/012_2024-10-26.jpg" alt="10.26 诺丁汉：大树下的草坪，地上落满黄叶，远处是房子。" loading="lazy" ></div><div class="cap" data-no="012"><span class="cap-meta">10.26 诺丁汉</span><span class="cap-desc">大树下的草坪，地上落满黄叶，远处是房子。</span></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">007 / 074</span></div></section>
+<section class="page" data-p="8"><div class="inner mix-3 m3-row"><div class="m3-left"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="013" src="assets/013_2024-10-27.jpg" alt="10.27 诺丁汉：一只鹿躺在草地上，鹿角分叉，旁边是树。" loading="lazy" ></div><div class="cap" data-no="013"><span class="cap-meta">10.27 诺丁汉</span><span class="cap-desc">一只鹿躺在草地上，鹿角分叉，旁边是树。</span></div></div></div><div class="m3-right"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="014" src="assets/014_2024-10-29.jpg" alt="10.29 诺丁汉：夜晚的图书馆阅览室，长桌和台灯亮着。" loading="lazy" ></div><div class="cap" data-no="014"><span class="cap-meta">10.29 诺丁汉</span><span class="cap-desc">夜晚的图书馆阅览室，长桌和台灯亮着。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="015" src="assets/015_2024-11-13.jpg" alt="11.13 诺丁汉：一座红砖老楼的钟楼立面，从下往上看。" loading="lazy" ></div><div class="cap" data-no="015"><span class="cap-meta">11.13 诺丁汉</span><span class="cap-desc">一座红砖老楼的钟楼立面，从下往上看。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">008 / 074</span></div></section>
+<section class="page" data-p="9"><div class="inner mix-3 m3-row"><div class="m3-left"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="016" src="assets/016_2024-11-18.jpg" alt="11.18 诺丁汉：夜里路灯亮着，光晕很大，树枝是黑的。" loading="lazy" ></div><div class="cap" data-no="016"><span class="cap-meta">11.18 诺丁汉</span><span class="cap-desc">夜里路灯亮着，光晕很大，树枝是黑的。</span></div></div></div><div class="m3-right"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="017" src="assets/017_2024-11-20.jpg" alt="11.20 诺丁汉：初雪，雪地里立着红色 NOTTINGHAM 标牌，后面是松树。" loading="lazy" ></div><div class="cap" data-no="017"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">初雪，雪地里立着红色 NOTTINGHAM 标牌，后面是松树。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="018" src="assets/018_2024-11-20.jpg" alt="11.20 诺丁汉：雪后的树林，阳光照在树干上，地上一层白雪。" loading="lazy" ></div><div class="cap" data-no="018"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">雪后的树林，阳光照在树干上，地上一层白雪。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">009 / 074</span></div></section>
+<section class="page" data-p="10"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="019" src="assets/019_2024-11-20.jpg" alt="11.20 诺丁汉：铺满落叶和残雪的小路，树影压在地上。" loading="lazy" ></div><div class="cap" data-no="019"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">铺满落叶和残雪的小路，树影压在地上。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="020" src="assets/020_2024-11-20.jpg" alt="11.20 诺丁汉：一道石墙，墙头积着雪，墙下是草地。" loading="lazy" ></div><div class="cap" data-no="020"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">一道石墙，墙头积着雪，墙下是草地。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="021" src="assets/021_2024-11-20.jpg" alt="11.20 诺丁汉：穿红衣的人坐在雪地长椅上，低头看手机。" loading="lazy" ></div><div class="cap" data-no="021"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">穿红衣的人坐在雪地长椅上，低头看手机。</span></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">010 / 074</span></div></section>
+<section class="page" data-p="11"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="022" src="assets/022_2024-11-20.jpg" alt="11.20 诺丁汉：一栋楼的门廊，门里透出暖光，有人正走进去。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2024年9—11月</div><div class="feat-date">2024-11-20</div><div class="feat-rule"></div><div class="cap big" data-no="022"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">一栋楼的门廊，门里透出暖光，有人正走进去。</span></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">011 / 074</span></div></section>
+<section class="page" data-p="12"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="023" src="assets/023_2024-11-20.jpg" alt="11.20 诺丁汉：雪地上升起太阳，云被染成金色。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2024年9—11月</div><div class="feat-date">2024-11-20</div><div class="feat-rule"></div><div class="cap big" data-no="023"><span class="cap-meta">11.20 诺丁汉</span><span class="cap-desc">雪地上升起太阳，云被染成金色。</span></div></div></div><div class="chrome"><span class="ch-name">2024年9—11月</span><span class="ch-pg">012 / 074</span></div></section>
+<section class="page chapter" data-p="13">
+        <div class="chp-bg"><img class="" data-no="024" src="assets/024_2024-12-20.jpg" alt="12.20 诺丁汉：五个人围坐在长桌边吃饭，桌上摆着披萨和酒。" loading="lazy" ></div>
+        <div class="chp-veil"></div>
+        <div class="chp-txt">
+          <div class="chp-kicker">CHAPTER 02</div>
+          <div class="chp-num">02</div>
+          <div class="chp-title">2024年12月—2025年2月</div>
+          <div class="chp-rule"></div>
+          <div class="chp-meta">2024-12-20 — 2025-02-27 &nbsp;·&nbsp; 33 张</div>
+        </div>
+        <div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">013 / 074</span></div></section>
+<section class="page" data-p="14"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="024" src="assets/024_2024-12-20.jpg" alt="12.20 诺丁汉：五个人围坐在长桌边吃饭，桌上摆着披萨和酒。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="024"><span class="cap-meta">12.20 诺丁汉</span><span class="cap-desc">五个人围坐在长桌边吃饭，桌上摆着披萨和酒。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="025" src="assets/025_2024-12-22.jpg" alt="12.22 伦敦：议会大厦和大本钟，天上有云，河边有栏杆。" loading="lazy" ></div><div class="cap" data-no="025"><span class="cap-meta">12.22 伦敦</span><span class="cap-desc">议会大厦和大本钟，天上有云，河边有栏杆。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="026" src="assets/026_2024-12-22.jpg" alt="12.22 伦敦：一排柱廊建筑，楼顶挂着旗，前面是草坪。" loading="lazy" ></div><div class="cap" data-no="026"><span class="cap-meta">12.22 伦敦</span><span class="cap-desc">一排柱廊建筑，楼顶挂着旗，前面是草坪。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">014 / 074</span></div></section>
+<section class="page" data-p="15"><div class="inner duo-h"><div class="hcard"><div class="hcard-photo"><img class="" data-no="027" src="assets/027_2024-12-22.jpg" alt="12.22 伦敦：泰晤士河夜景，对岸灯火亮着，水面倒影。" loading="lazy" ></div><div class="cap" data-no="027"><span class="cap-meta">12.22 伦敦</span><span class="cap-desc">泰晤士河夜景，对岸灯火亮着，水面倒影。</span></div></div><div class="hcard"><div class="hcard-photo"><img class="" data-no="028" src="assets/028_2024-12-22.jpg" alt="12.22 伦敦：从河边看伦敦眼和城市夜景，河面有灯影。" loading="lazy" ></div><div class="cap" data-no="028"><span class="cap-meta">12.22 伦敦</span><span class="cap-desc">从河边看伦敦眼和城市夜景，河面有灯影。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">015 / 074</span></div></section>
+<section class="page" data-p="16"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="029" src="assets/029_2024-12-22.jpg" alt="12.22 伦敦：伦敦塔桥亮着灯，桥上行车，河面上有船。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="029"><span class="cap-meta">12.22 伦敦</span><span class="cap-desc">伦敦塔桥亮着灯，桥上行车，河面上有船。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">016 / 074</span></div></section>
+<section class="page" data-p="17"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="030" src="assets/030_2024-12-22.jpg" alt="12.22 伦敦：夜里的大本钟，钟面亮着，河边停着船。" loading="lazy" ></div><div class="cap" data-no="030"><span class="cap-meta">12.22 伦敦</span><span class="cap-desc">夜里的大本钟，钟面亮着，河边停着船。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="031" src="assets/031_2024-12-23.jpg" alt="12.23 伦敦：一排联排老房子，路灯亮着，天是深蓝的。" loading="lazy" ></div><div class="cap" data-no="031"><span class="cap-meta">12.23 伦敦</span><span class="cap-desc">一排联排老房子，路灯亮着，天是深蓝的。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="032" src="assets/032_2024-12-23.jpg" alt="12.23 伦敦：大本钟在阴天里，旁边有树和栏杆。" loading="lazy" ></div><div class="cap" data-no="032"><span class="cap-meta">12.23 伦敦</span><span class="cap-desc">大本钟在阴天里，旁边有树和栏杆。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">017 / 074</span></div></section>
+<section class="page" data-p="18"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="033" src="assets/033_2024-12-23.jpg" alt="12.23 伦敦：一条商业街，头顶挂满白色灯饰，街上有人。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="033"><span class="cap-meta">12.23 伦敦</span><span class="cap-desc">一条商业街，头顶挂满白色灯饰，街上有人。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="034" src="assets/034_2024-12-25.jpg" alt="12.25 诺丁汉：林荫大道，路两边是落光叶子的树，天晴。" loading="lazy" ></div><div class="cap" data-no="034"><span class="cap-meta">12.25 诺丁汉</span><span class="cap-desc">林荫大道，路两边是落光叶子的树，天晴。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="035" src="assets/035_2024-12-25.jpg" alt="12.25 诺丁汉：Wollaton Hall 立在草地上，蓝天白云。" loading="lazy" ></div><div class="cap" data-no="035"><span class="cap-meta">12.25 诺丁汉</span><span class="cap-desc">Wollaton Hall 立在草地上，蓝天白云。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">018 / 074</span></div></section>
+<section class="page" data-p="19"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="036" src="assets/036_2025-01-02.jpg" alt="1.2 机场：一个人在登机口排队，背着包，手里拿着证件。" loading="lazy" ></div><div class="cap" data-no="036"><span class="cap-meta">1.2 机场</span><span class="cap-desc">一个人在登机口排队，背着包，手里拿着证件。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="037" src="assets/037_2025-01-02.jpg" alt="1.2 塞尔维亚：老城的尖塔和红屋顶，天是蓝的。" loading="lazy" ></div><div class="cap" data-no="037"><span class="cap-meta">1.2 塞尔维亚</span><span class="cap-desc">老城的尖塔和红屋顶，天是蓝的。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="038" src="assets/038_2025-01-02.jpg" alt="1.2 塞尔维亚：教堂尖塔和红瓦屋顶，夕阳照着，天边泛红。" loading="lazy" ></div><div class="cap" data-no="038"><span class="cap-meta">1.2 塞尔维亚</span><span class="cap-desc">教堂尖塔和红瓦屋顶，夕阳照着，天边泛红。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">019 / 074</span></div></section>
+<section class="page" data-p="20"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="039" src="assets/039_2025-01-02.jpg" alt="1.2 塞尔维亚：从高处看城市，夕阳落下，远处是烟囱和屋顶。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="039"><span class="cap-meta">1.2 塞尔维亚</span><span class="cap-desc">从高处看城市，夕阳落下，远处是烟囱和屋顶。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="040" src="assets/040_2025-01-02.jpg" alt="1.2 塞尔维亚：夕阳落下，天边泛紫红，前面是黑色的屋顶。" loading="lazy" ></div><div class="cap" data-no="040"><span class="cap-meta">1.2 塞尔维亚</span><span class="cap-desc">夕阳落下，天边泛紫红，前面是黑色的屋顶。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="041" src="assets/041_2025-01-04.jpg" alt="1.4 黑山：海湾边的小镇，红瓦房挨着山，海水很蓝。" loading="lazy" ></div><div class="cap" data-no="041"><span class="cap-meta">1.4 黑山</span><span class="cap-desc">海湾边的小镇，红瓦房挨着山，海水很蓝。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">020 / 074</span></div></section>
+<section class="page" data-p="21"><div class="inner duo-v"><div class="vcard"><div class="vcard-photo"><img class="" data-no="042" src="assets/042_2025-01-04.jpg" alt="1.4 黑山：雪山下的海湾，岸边有房子，水是深蓝色。" loading="lazy" ></div><div class="cap" data-no="042"><span class="cap-meta">1.4 黑山</span><span class="cap-desc">雪山下的海湾，岸边有房子，水是深蓝色。</span></div></div><div class="vcard"><div class="vcard-photo"><img class="" data-no="043" src="assets/043_2025-01-04.jpg" alt="1.4 黑山：石砌的岸边停着小船，背景是高山和云。" loading="lazy" ></div><div class="cap" data-no="043"><span class="cap-meta">1.4 黑山</span><span class="cap-desc">石砌的岸边停着小船，背景是高山和云。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">021 / 074</span></div></section>
+<section class="page" data-p="22"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="044" src="assets/044_2025-01-04.jpg" alt="1.4 黑山：石砌岸边停着几艘白色小船，水面很静。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="044"><span class="cap-meta">1.4 黑山</span><span class="cap-desc">石砌岸边停着几艘白色小船，水面很静。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">022 / 074</span></div></section>
+<section class="page" data-p="23"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="045" src="assets/045_2025-01-04.jpg" alt="1.4 黑山：海湾里的长堤伸进水里，远处是雪山和村子。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="045"><span class="cap-meta">1.4 黑山</span><span class="cap-desc">海湾里的长堤伸进水里，远处是雪山和村子。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">023 / 074</span></div></section>
+<section class="page" data-p="24"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="046" src="assets/046_2025-01-04.jpg" alt="1.4 黑山：水边的老城，石头房子一排排，前面停着红色的船。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="046"><span class="cap-meta">1.4 黑山</span><span class="cap-desc">水边的老城，石头房子一排排，前面停着红色的船。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">024 / 074</span></div></section>
+<section class="page" data-p="25"><div class="inner row-mix2"><div class="rmix"><img class="" data-no="047" src="assets/047_2025-01-05.jpg" alt="1.5 黑山：从高处俯拍海湾，阳光在水面上拉出一道亮带。" loading="lazy" ><div class="rmix-cap"><div class="cap" data-no="047"><span class="cap-meta">1.5 黑山</span><span class="cap-desc">从高处俯拍海湾，阳光在水面上拉出一道亮带。</span></div></div></div><div class="rmix"><img class="" data-no="048" src="assets/048_2025-01-05.jpg" alt="1.5 黑山：戴头盔的两个人自拍，头盔上贴着贴纸。" loading="lazy" ><div class="rmix-cap"><div class="cap" data-no="048"><span class="cap-meta">1.5 黑山</span><span class="cap-desc">戴头盔的两个人自拍，头盔上贴着贴纸。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">025 / 074</span></div></section>
+<section class="page" data-p="26"><div class="inner duo-v"><div class="vcard"><div class="vcard-photo"><img class="" data-no="049" src="assets/049_2025-01-05.jpg" alt="1.5 黑山：海上日落，云是橙红色的，水面上有小船。" loading="lazy" ></div><div class="cap" data-no="049"><span class="cap-meta">1.5 黑山</span><span class="cap-desc">海上日落，云是橙红色的，水面上有小船。</span></div></div><div class="vcard"><div class="vcard-photo"><img class="" data-no="050" src="assets/050_2025-01-05.jpg" alt="1.5 黑山：夕阳落在海平面上，远处的岛是黑色的剪影。" loading="lazy" ></div><div class="cap" data-no="050"><span class="cap-meta">1.5 黑山</span><span class="cap-desc">夕阳落在海平面上，远处的岛是黑色的剪影。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">026 / 074</span></div></section>
+<section class="page" data-p="27"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="051" src="assets/051_2025-01-06.jpg" alt="1.6 黑山：阴天里的湖和山，水面平静，岸边有房子。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="051"><span class="cap-meta">1.6 黑山</span><span class="cap-desc">阴天里的湖和山，水面平静，岸边有房子。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="052" src="assets/052_2025-01-06.jpg" alt="1.6 黑山：雾里的码头，远处的山和城市都看不清。" loading="lazy" ></div><div class="cap" data-no="052"><span class="cap-meta">1.6 黑山</span><span class="cap-desc">雾里的码头，远处的山和城市都看不清。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="053" src="assets/053_2025-01-06.jpg" alt="1.6 黑山：石板路边一栋白墙红窗的房子，门口有灯。" loading="lazy" ></div><div class="cap" data-no="053"><span class="cap-meta">1.6 黑山</span><span class="cap-desc">石板路边一栋白墙红窗的房子，门口有灯。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">027 / 074</span></div></section>
+<section class="page" data-p="28"><div class="inner row-mix2"><div class="rmix"><img class="" data-no="054" src="assets/054_2025-01-06.jpg" alt="1.6 黑山：从高处看整座城和海湾，云压在山顶上。" loading="lazy" ><div class="rmix-cap"><div class="cap" data-no="054"><span class="cap-meta">1.6 黑山</span><span class="cap-desc">从高处看整座城和海湾，云压在山顶上。</span></div></div></div><div class="rmix"><img class="" data-no="055" src="assets/055_2025-01-25.jpg" alt="1.25 诺丁汉：草地上立着一栋老楼，天上有一道飞机云。" loading="lazy" ><div class="rmix-cap"><div class="cap" data-no="055"><span class="cap-meta">1.25 诺丁汉</span><span class="cap-desc">草地上立着一栋老楼，天上有一道飞机云。</span></div></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">028 / 074</span></div></section>
+<section class="page" data-p="29"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="056" src="assets/056_2025-02-27.jpg" alt="2.27 诺丁汉：傍晚的路口，天边是橙色的云，有人过马路。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2024年12月—2025年2月</div><div class="feat-date">2025-02-27</div><div class="feat-rule"></div><div class="cap big" data-no="056"><span class="cap-meta">2.27 诺丁汉</span><span class="cap-desc">傍晚的路口，天边是橙色的云，有人过马路。</span></div></div></div><div class="chrome"><span class="ch-name">2024年12月—2025年2月</span><span class="ch-pg">029 / 074</span></div></section>
+<section class="page chapter" data-p="30">
+        <div class="chp-bg"><img class="" data-no="057" src="assets/057_2025-03-08.jpg" alt="3.8 诺丁汉：五个人围着长桌吃饭，桌上是披萨和酒。" loading="lazy" ></div>
+        <div class="chp-veil"></div>
+        <div class="chp-txt">
+          <div class="chp-kicker">CHAPTER 03</div>
+          <div class="chp-num">03</div>
+          <div class="chp-title">2025年3—5月</div>
+          <div class="chp-rule"></div>
+          <div class="chp-meta">2025-03-08 — 2025-05-30 &nbsp;·&nbsp; 31 张</div>
+        </div>
+        <div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">030 / 074</span></div></section>
+<section class="page" data-p="31"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="057" src="assets/057_2025-03-08.jpg" alt="3.8 诺丁汉：五个人围着长桌吃饭，桌上是披萨和酒。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="057"><span class="cap-meta">3.8 诺丁汉</span><span class="cap-desc">五个人围着长桌吃饭，桌上是披萨和酒。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="058" src="assets/058_2025-03-15.jpg" alt="3.15 诺丁汉：一大片深蓝的云，边缘被光打亮。" loading="lazy" ></div><div class="cap" data-no="058"><span class="cap-meta">3.15 诺丁汉</span><span class="cap-desc">一大片深蓝的云，边缘被光打亮。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="059" src="assets/059_2025-03-18.jpg" alt="3.18 诺丁汉：树上挂满彩色锁和牌子，上面写着 Control Tower。" loading="lazy" ></div><div class="cap" data-no="059"><span class="cap-meta">3.18 诺丁汉</span><span class="cap-desc">树上挂满彩色锁和牌子，上面写着 Control Tower。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">031 / 074</span></div></section>
+<section class="page" data-p="32"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="060" src="assets/060_2025-03-18.jpg" alt="3.18 诺丁汉：一扇窗，窗台上坐着一只猫，往窗外看。" loading="lazy" ></div><div class="cap" data-no="060"><span class="cap-meta">3.18 诺丁汉</span><span class="cap-desc">一扇窗，窗台上坐着一只猫，往窗外看。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="061" src="assets/061_2025-03-19.jpg" alt="3.19 峰区：一片褐色的山地，天很蓝，地上有羊。" loading="lazy" ></div><div class="cap" data-no="061"><span class="cap-meta">3.19 峰区</span><span class="cap-desc">一片褐色的山地，天很蓝，地上有羊。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="062" src="assets/062_2025-03-19.jpg" alt="3.19 峰区：一个人坐在山脊的石头上，背对镜头看远处的山谷。" loading="lazy" ></div><div class="cap" data-no="062"><span class="cap-meta">3.19 峰区</span><span class="cap-desc">一个人坐在山脊的石头上，背对镜头看远处的山谷。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">032 / 074</span></div></section>
+<section class="page" data-p="33"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="063" src="assets/063_2025-03-19.jpg" alt="3.19 峰区：穿蓝衣白帽的人坐在石头上，手撑着地，背后是田野。" loading="lazy" ></div><div class="cap" data-no="063"><span class="cap-meta">3.19 峰区</span><span class="cap-desc">穿蓝衣白帽的人坐在石头上，手撑着地，背后是田野。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="064" src="assets/064_2025-03-19.jpg" alt="3.19 峰区：岩石顶上望出去，远处是平原，天很亮。" loading="lazy" ></div><div class="cap" data-no="064"><span class="cap-meta">3.19 峰区</span><span class="cap-desc">岩石顶上望出去，远处是平原，天很亮。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="065" src="assets/065_2025-03-19.jpg" alt="3.19 峰区：山谷里的水库，一个人站在高处看，水弯弯曲曲。" loading="lazy" ></div><div class="cap" data-no="065"><span class="cap-meta">3.19 峰区</span><span class="cap-desc">山谷里的水库，一个人站在高处看，水弯弯曲曲。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">033 / 074</span></div></section>
+<section class="page" data-p="34"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="066" src="assets/066_2025-03-19.jpg" alt="3.19 峰区：草地上站着一只白羊，低头吃草。" loading="lazy" ></div><div class="cap" data-no="066"><span class="cap-meta">3.19 峰区</span><span class="cap-desc">草地上站着一只白羊，低头吃草。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="067" src="assets/067_2025-03-31.jpg" alt="3.31 诺丁汉：一条林荫小路，两边是树，路面上有落叶。" loading="lazy" ></div><div class="cap" data-no="067"><span class="cap-meta">3.31 诺丁汉</span><span class="cap-desc">一条林荫小路，两边是树，路面上有落叶。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="068" src="assets/068_2025-03-31.jpg" alt="3.31 诺丁汉：草坡上一个人骑车经过，远处是湖。" loading="lazy" ></div><div class="cap" data-no="068"><span class="cap-meta">3.31 诺丁汉</span><span class="cap-desc">草坡上一个人骑车经过，远处是湖。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">034 / 074</span></div></section>
+<section class="page" data-p="35"><div class="inner duo-h"><div class="hcard"><div class="hcard-photo"><img class="" data-no="069" src="assets/069_2025-04-07.jpg" alt="4.7 林肯：一个人站在自行车旁，身后是田野和树。" loading="lazy" ></div><div class="cap" data-no="069"><span class="cap-meta">4.7 林肯</span><span class="cap-desc">一个人站在自行车旁，身后是田野和树。</span></div></div><div class="hcard"><div class="hcard-photo"><img class="" data-no="070" src="assets/070_2025-04-07.jpg" alt="4.7 林肯：一辆绿色自行车停在栏杆边，车筐里放着东西。" loading="lazy" ></div><div class="cap" data-no="070"><span class="cap-meta">4.7 林肯</span><span class="cap-desc">一辆绿色自行车停在栏杆边，车筐里放着东西。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">035 / 074</span></div></section>
+<section class="page" data-p="36"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="071" src="assets/071_2025-04-07.jpg" alt="4.7 诺丁汉：一片开阔的田野，天很蓝，远处是树林。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="071"><span class="cap-meta">4.7 诺丁汉</span><span class="cap-desc">一片开阔的田野，天很蓝，远处是树林。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">036 / 074</span></div></section>
+<section class="page" data-p="37"><div class="inner mix-3 m3-row"><div class="m3-left"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="072" src="assets/072_2025-04-10.jpg" alt="4.10 曼彻斯特：一扇高大的花窗玻璃，深色木框。" loading="lazy" ></div><div class="cap" data-no="072"><span class="cap-meta">4.10 曼彻斯特</span><span class="cap-desc">一扇高大的花窗玻璃，深色木框。</span></div></div></div><div class="m3-right"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="073" src="assets/073_2025-04-13.jpg" alt="4.13 波士顿：一座老教堂前停着自行车，墙边有红色的花。" loading="lazy" ></div><div class="cap" data-no="073"><span class="cap-meta">4.13 波士顿</span><span class="cap-desc">一座老教堂前停着自行车，墙边有红色的花。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="074" src="assets/074_2025-04-15.jpg" alt="4.15 诺丁汉：窗台上坐着一只灰猫，窗外是红墙。" loading="lazy" ></div><div class="cap" data-no="074"><span class="cap-meta">4.15 诺丁汉</span><span class="cap-desc">窗台上坐着一只灰猫，窗外是红墙。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">037 / 074</span></div></section>
+<section class="page" data-p="38"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="075" src="assets/075_2025-04-27.jpg" alt="4.27 诺丁汉：树荫下的小路，阳光从叶子间洒下来。" loading="lazy" ></div><div class="cap" data-no="075"><span class="cap-meta">4.27 诺丁汉</span><span class="cap-desc">树荫下的小路，阳光从叶子间洒下来。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="076" src="assets/076_2025-04-27.jpg" alt="4.27 诺丁汉：Wollaton Hall 前的草坪，有羊在吃草。" loading="lazy" ></div><div class="cap" data-no="076"><span class="cap-meta">4.27 诺丁汉</span><span class="cap-desc">Wollaton Hall 前的草坪，有羊在吃草。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="077" src="assets/077_2025-05-06.jpg" alt="5.6 诺丁汉：一栋红砖公寓楼，天很蓝，云很白。" loading="lazy" ></div><div class="cap" data-no="077"><span class="cap-meta">5.6 诺丁汉</span><span class="cap-desc">一栋红砖公寓楼，天很蓝，云很白。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">038 / 074</span></div></section>
+<section class="page" data-p="39"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="078" src="assets/078_2025-05-13.jpg" alt="5.13 巴黎：从飞机舷窗看出去，机翼和云在画面里。" loading="lazy" ></div><div class="cap" data-no="078"><span class="cap-meta">5.13 巴黎</span><span class="cap-desc">从飞机舷窗看出去，机翼和云在画面里。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="079" src="assets/079_2025-05-13.jpg" alt="5.13 巴黎：埃菲尔铁塔亮着灯，夜空是黑的，塔下有人。" loading="lazy" ></div><div class="cap" data-no="079"><span class="cap-meta">5.13 巴黎</span><span class="cap-desc">埃菲尔铁塔亮着灯，夜空是黑的，塔下有人。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="080" src="assets/080_2025-05-14.jpg" alt="5.14 巴黎：卢浮宫里的蒙娜丽莎，挂在金色画框里。" loading="lazy" ></div><div class="cap" data-no="080"><span class="cap-meta">5.14 巴黎</span><span class="cap-desc">卢浮宫里的蒙娜丽莎，挂在金色画框里。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">039 / 074</span></div></section>
+<section class="page" data-p="40"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="081" src="assets/081_2025-05-14.jpg" alt="5.14 巴黎：一处广场，中间有玻璃金字塔，后面是老建筑。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="081"><span class="cap-meta">5.14 巴黎</span><span class="cap-desc">一处广场，中间有玻璃金字塔，后面是老建筑。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="082" src="assets/082_2025-05-14.jpg" alt="5.14 巴黎：白天看埃菲尔铁塔，蓝天白云，塔下是绿地。" loading="lazy" ></div><div class="cap" data-no="082"><span class="cap-meta">5.14 巴黎</span><span class="cap-desc">白天看埃菲尔铁塔，蓝天白云，塔下是绿地。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="083" src="assets/083_2025-05-15.jpg" alt="5.15 巴黎：凯旋门，门上有雕刻，路边有车流。" loading="lazy" ></div><div class="cap" data-no="083"><span class="cap-meta">5.15 巴黎</span><span class="cap-desc">凯旋门，门上有雕刻，路边有车流。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">040 / 074</span></div></section>
+<section class="page" data-p="41"><div class="inner duo-v"><div class="vcard"><div class="vcard-photo"><img class="" data-no="084" src="assets/084_2025-05-15.jpg" alt="5.15 巴黎：一座立柱上的金色雕像，背景是蓝天。" loading="lazy" ></div><div class="cap" data-no="084"><span class="cap-meta">5.15 巴黎</span><span class="cap-desc">一座立柱上的金色雕像，背景是蓝天。</span></div></div><div class="vcard"><div class="vcard-photo"><img class="" data-no="085" src="assets/085_2025-05-28.jpg" alt="5.28 诺丁汉：一棵大树下的草地，旁边停着自行车。" loading="lazy" ></div><div class="cap" data-no="085"><span class="cap-meta">5.28 诺丁汉</span><span class="cap-desc">一棵大树下的草地，旁边停着自行车。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">041 / 074</span></div></section>
+<section class="page" data-p="42"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="086" src="assets/086_2025-05-30.jpg" alt="5.30 诺丁汉：傍晚的天空，一大团白云压在屋顶上。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2025年3—5月</div><div class="feat-date">2025-05-30</div><div class="feat-rule"></div><div class="cap big" data-no="086"><span class="cap-meta">5.30 诺丁汉</span><span class="cap-desc">傍晚的天空，一大团白云压在屋顶上。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">042 / 074</span></div></section>
+<section class="page" data-p="43"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="087" src="assets/087_2025-05-30.jpg" alt="5.30 诺丁汉：傍晚的街道，路边停着车，天空有大片白云。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2025年3—5月</div><div class="feat-date">2025-05-30</div><div class="feat-rule"></div><div class="cap big" data-no="087"><span class="cap-meta">5.30 诺丁汉</span><span class="cap-desc">傍晚的街道，路边停着车，天空有大片白云。</span></div></div></div><div class="chrome"><span class="ch-name">2025年3—5月</span><span class="ch-pg">043 / 074</span></div></section>
+<section class="page chapter" data-p="44">
+        <div class="chp-bg"><img class="" data-no="088" src="assets/088_2025-06-13.jpg" alt="6.13 诺丁汉：河边的浅滩，水冲过石头，泛着白沫。" loading="lazy" ></div>
+        <div class="chp-veil"></div>
+        <div class="chp-txt">
+          <div class="chp-kicker">CHAPTER 04</div>
+          <div class="chp-num">04</div>
+          <div class="chp-title">2025年6—7月</div>
+          <div class="chp-rule"></div>
+          <div class="chp-meta">2025-06-13 — 2025-07-31 &nbsp;·&nbsp; 16 张</div>
+        </div>
+        <div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">044 / 074</span></div></section>
+<section class="page" data-p="45"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="088" src="assets/088_2025-06-13.jpg" alt="6.13 诺丁汉：河边的浅滩，水冲过石头，泛着白沫。" loading="lazy" ></div><div class="cap" data-no="088"><span class="cap-meta">6.13 诺丁汉</span><span class="cap-desc">河边的浅滩，水冲过石头，泛着白沫。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="089" src="assets/089_2025-06-13.jpg" alt="6.13 诺丁汉：一片湖，水面上有鸭子，对岸是树。" loading="lazy" ></div><div class="cap" data-no="089"><span class="cap-meta">6.13 诺丁汉</span><span class="cap-desc">一片湖，水面上有鸭子，对岸是树。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="090" src="assets/090_2025-06-19.jpg" alt="6.19 诺丁汉：河面上的桥，天很蓝，两岸是树。" loading="lazy" ></div><div class="cap" data-no="090"><span class="cap-meta">6.19 诺丁汉</span><span class="cap-desc">河面上的桥，天很蓝，两岸是树。</span></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">045 / 074</span></div></section>
+<section class="page" data-p="46"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="091" src="assets/091_2025-06-19.jpg" alt="6.19 诺丁汉：水边的芦苇，几只水鸟游过。" loading="lazy" ></div><div class="cap" data-no="091"><span class="cap-meta">6.19 诺丁汉</span><span class="cap-desc">水边的芦苇，几只水鸟游过。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="092" src="assets/092_2025-06-29.jpg" alt="6.29 诺丁汉：草丛里站着一只鹿，回头看镜头。" loading="lazy" ></div><div class="cap" data-no="092"><span class="cap-meta">6.29 诺丁汉</span><span class="cap-desc">草丛里站着一只鹿，回头看镜头。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="093" src="assets/093_2025-06-30.jpg" alt="6.30 诺丁汉：路边的自行车标志牌，蓝色圆形，写着 End of route。" loading="lazy" ></div><div class="cap" data-no="093"><span class="cap-meta">6.30 诺丁汉</span><span class="cap-desc">路边的自行车标志牌，蓝色圆形，写着 End of route。</span></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">046 / 074</span></div></section>
+<section class="page" data-p="47"><div class="inner mix-3 m3-row"><div class="m3-left"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="094" src="assets/094_2025-06-30.jpg" alt="6.30 诺丁汉：夜里的树，剪影压在路灯的光上。" loading="lazy" ></div><div class="cap" data-no="094"><span class="cap-meta">6.30 诺丁汉</span><span class="cap-desc">夜里的树，剪影压在路灯的光上。</span></div></div></div><div class="m3-right"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="095" src="assets/095_2025-07-05.jpg" alt="7.5 诺丁汉：GOTHAM 路牌下停着一辆自行车，旁边是草地。" loading="lazy" ></div><div class="cap" data-no="095"><span class="cap-meta">7.5 诺丁汉</span><span class="cap-desc">GOTHAM 路牌下停着一辆自行车，旁边是草地。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="096" src="assets/096_2025-07-09.jpg" alt="7.9 诺丁汉：晚饭后散步，路边亮着灯，远处是一座塔。" loading="lazy" ></div><div class="cap" data-no="096"><span class="cap-meta">7.9 诺丁汉</span><span class="cap-desc">晚饭后散步，路边亮着灯，远处是一座塔。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">047 / 074</span></div></section>
+<section class="page" data-p="48"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="097" src="assets/097_2025-07-09.jpg" alt="7.9 诺丁汉：一栋红砖楼的门口，门上方亮着一盏灯。" loading="lazy" ></div><div class="cap" data-no="097"><span class="cap-meta">7.9 诺丁汉</span><span class="cap-desc">一栋红砖楼的门口，门上方亮着一盏灯。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="098" src="assets/098_2025-07-09.jpg" alt="7.9 诺丁汉：傍晚的公园，天边是粉色的云，地上有小路。" loading="lazy" ></div><div class="cap" data-no="098"><span class="cap-meta">7.9 诺丁汉</span><span class="cap-desc">傍晚的公园，天边是粉色的云，地上有小路。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="099" src="assets/099_2025-07-09.jpg" alt="7.9 诺丁汉：夜里的圆楼，灯火通明，倒映在水里。" loading="lazy" ></div><div class="cap" data-no="099"><span class="cap-meta">7.9 诺丁汉</span><span class="cap-desc">夜里的圆楼，灯火通明，倒映在水里。</span></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">048 / 074</span></div></section>
+<section class="page" data-p="49"><div class="inner duo-h"><div class="hcard"><div class="hcard-photo"><img class="" data-no="100" src="assets/100_2025-07-13.jpg" alt="7.13 诺丁汉：一辆自行车停在路边，旁边是广场和红砖楼。" loading="lazy" ></div><div class="cap" data-no="100"><span class="cap-meta">7.13 诺丁汉</span><span class="cap-desc">一辆自行车停在路边，旁边是广场和红砖楼。</span></div></div><div class="hcard"><div class="hcard-photo"><img class="" data-no="101" src="assets/101_2025-07-13.jpg" alt="7.13 诺丁汉：收割后的田野，地上有几个草垛，天上有云。" loading="lazy" ></div><div class="cap" data-no="101"><span class="cap-meta">7.13 诺丁汉</span><span class="cap-desc">收割后的田野，地上有几个草垛，天上有云。</span></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">049 / 074</span></div></section>
+<section class="page" data-p="50"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="102" src="assets/102_2025-07-28.jpg" alt="7.28 诺丁汉：一只手举着干枯的树枝，背景是田野和蓝天。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2025年6—7月</div><div class="feat-date">2025-07-28</div><div class="feat-rule"></div><div class="cap big" data-no="102"><span class="cap-meta">7.28 诺丁汉</span><span class="cap-desc">一只手举着干枯的树枝，背景是田野和蓝天。</span></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">050 / 074</span></div></section>
+<section class="page" data-p="51"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="103" src="assets/103_2025-07-31.jpg" alt="7.31 诺丁汉：一栋红砖公寓楼，傍晚的阳光照在墙上。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2025年6—7月</div><div class="feat-date">2025-07-31</div><div class="feat-rule"></div><div class="cap big" data-no="103"><span class="cap-meta">7.31 诺丁汉</span><span class="cap-desc">一栋红砖公寓楼，傍晚的阳光照在墙上。</span></div></div></div><div class="chrome"><span class="ch-name">2025年6—7月</span><span class="ch-pg">051 / 074</span></div></section>
+<section class="page chapter" data-p="52">
+        <div class="chp-bg"><img class="" data-no="114" src="assets/114_2025-08-15.jpg" alt="8.15 诺丁汉：房间里四个人围桌而坐，桌上有电脑和杯子。" loading="lazy" ></div>
+        <div class="chp-veil"></div>
+        <div class="chp-txt">
+          <div class="chp-kicker">CHAPTER 05</div>
+          <div class="chp-num">05</div>
+          <div class="chp-title">2025年8月</div>
+          <div class="chp-rule"></div>
+          <div class="chp-meta">2025-08-02 — 2025-08-27 &nbsp;·&nbsp; 15 张</div>
+        </div>
+        <div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">052 / 074</span></div></section>
+<section class="page" data-p="53"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="104" src="assets/104_2025-08-02.jpg" alt="8.2 牛津：一座老学院的塔楼和草坪，天很蓝。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="104"><span class="cap-meta">8.2 牛津</span><span class="cap-desc">一座老学院的塔楼和草坪，天很蓝。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="105" src="assets/105_2025-08-02.jpg" alt="8.2 牛津：教堂里的彩色玻璃窗和讲坛，坐满了人。" loading="lazy" ></div><div class="cap" data-no="105"><span class="cap-meta">8.2 牛津</span><span class="cap-desc">教堂里的彩色玻璃窗和讲坛，坐满了人。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="106" src="assets/106_2025-08-02.jpg" alt="8.2 牛津：一座尖塔从回廊里露出来，蓝天白云。" loading="lazy" ></div><div class="cap" data-no="106"><span class="cap-meta">8.2 牛津</span><span class="cap-desc">一座尖塔从回廊里露出来，蓝天白云。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">053 / 074</span></div></section>
+<section class="page" data-p="54"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="107" src="assets/107_2025-08-02.jpg" alt="8.2 牛津：回廊的石柱和扇形拱顶，光线很暗。" loading="lazy" ></div><div class="cap" data-no="107"><span class="cap-meta">8.2 牛津</span><span class="cap-desc">回廊的石柱和扇形拱顶，光线很暗。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="108" src="assets/108_2025-08-02.jpg" alt="8.2 牛津：石栏杆和窗台，阳光照进来。" loading="lazy" ></div><div class="cap" data-no="108"><span class="cap-meta">8.2 牛津</span><span class="cap-desc">石栏杆和窗台，阳光照进来。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="109" src="assets/109_2025-08-02.jpg" alt="8.2 牛津：老学院的塔楼，前面是树木和蓝天。" loading="lazy" ></div><div class="cap" data-no="109"><span class="cap-meta">8.2 牛津</span><span class="cap-desc">老学院的塔楼，前面是树木和蓝天。</span></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">054 / 074</span></div></section>
+<section class="page" data-p="55"><div class="inner duo-h"><div class="hcard"><div class="hcard-photo"><img class="" data-no="110" src="assets/110_2025-08-08.jpg" alt="8.8 诺丁汉：一片开阔的田野，天上有云，远处是树林。" loading="lazy" ></div><div class="cap" data-no="110"><span class="cap-meta">8.8 诺丁汉</span><span class="cap-desc">一片开阔的田野，天上有云，远处是树林。</span></div></div><div class="hcard"><div class="hcard-photo"><img class="" data-no="111" src="assets/111_2025-08-08.jpg" alt="8.8 诺丁汉：草地上放着一辆自行车，天很蓝。" loading="lazy" ></div><div class="cap" data-no="111"><span class="cap-meta">8.8 诺丁汉</span><span class="cap-desc">草地上放着一辆自行车，天很蓝。</span></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">055 / 074</span></div></section>
+<section class="page" data-p="56"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="112" src="assets/112_2025-08-10.jpg" alt="8.10 诺丁汉：Gedling 的土路上停着自行车，两边是草地。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="112"><span class="cap-meta">8.10 诺丁汉</span><span class="cap-desc">Gedling 的土路上停着自行车，两边是草地。</span></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">056 / 074</span></div></section>
+<section class="page" data-p="57"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="113" src="assets/113_2025-08-15.jpg" alt="8.15 诺丁汉：四个人站在楼前合影，天很蓝，地上有树影。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="113"><span class="cap-meta">8.15 诺丁汉</span><span class="cap-desc">四个人站在楼前合影，天很蓝，地上有树影。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="114" src="assets/114_2025-08-15.jpg" alt="8.15 诺丁汉：房间里四个人围桌而坐，桌上有电脑和杯子。" loading="lazy" ></div><div class="cap" data-no="114"><span class="cap-meta">8.15 诺丁汉</span><span class="cap-desc">房间里四个人围桌而坐，桌上有电脑和杯子。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="115" src="assets/115_2025-08-16.jpg" alt="8.16 诺丁汉：一个人推着自行车站在草地上，天阴着。" loading="lazy" ></div><div class="cap" data-no="115"><span class="cap-meta">8.16 诺丁汉</span><span class="cap-desc">一个人推着自行车站在草地上，天阴着。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">057 / 074</span></div></section>
+<section class="page" data-p="58"><div class="inner duo-v"><div class="vcard"><div class="vcard-photo"><img class="" data-no="116" src="assets/116_2025-08-25.jpg" alt="8.25 诺丁汉：傍晚的街道，路灯亮着，天边是粉色的云。" loading="lazy" ></div><div class="cap" data-no="116"><span class="cap-meta">8.25 诺丁汉</span><span class="cap-desc">傍晚的街道，路灯亮着，天边是粉色的云。</span></div></div><div class="vcard"><div class="vcard-photo"><img class="" data-no="117" src="assets/117_2025-08-26.jpg" alt="8.26 诺丁汉：金黄的麦田，天阴着，远处有树。" loading="lazy" ></div><div class="cap" data-no="117"><span class="cap-meta">8.26 诺丁汉</span><span class="cap-desc">金黄的麦田，天阴着，远处有树。</span></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">058 / 074</span></div></section>
+<section class="page" data-p="59"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="118" src="assets/118_2025-08-27.jpg" alt="8.27 诺丁汉：傍晚的马路，车流和红绿灯，天边是橙红色的晚霞。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="118"><span class="cap-meta">8.27 诺丁汉</span><span class="cap-desc">傍晚的马路，车流和红绿灯，天边是橙红色的晚霞。</span></div></div></div><div class="chrome"><span class="ch-name">2025年8月</span><span class="ch-pg">059 / 074</span></div></section>
+<section class="page chapter" data-p="60">
+        <div class="chp-bg"><img class="" data-no="129" src="assets/129_2025-09-16.jpg" alt="9.16 湖区：走累了坐在林间的木阶上，橙色外套很显眼。" loading="lazy" ></div>
+        <div class="chp-veil"></div>
+        <div class="chp-txt">
+          <div class="chp-kicker">CHAPTER 06</div>
+          <div class="chp-num">06</div>
+          <div class="chp-title">2025年9月</div>
+          <div class="chp-rule"></div>
+          <div class="chp-meta">2025-09-13 — 2025-09-21 &nbsp;·&nbsp; 30 张</div>
+        </div>
+        <div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">060 / 074</span></div></section>
+<section class="page" data-p="61"><div class="inner mix-3 m3-row"><div class="m3-left"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="119" src="assets/119_2025-09-13.jpg" alt="9.13 诺丁汉：傍晚的晚霞，树影压在下面，天边一片橙红。" loading="lazy" ></div><div class="cap" data-no="119"><span class="cap-meta">9.13 诺丁汉</span><span class="cap-desc">傍晚的晚霞，树影压在下面，天边一片橙红。</span></div></div></div><div class="m3-right"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="120" src="assets/120_2025-09-13.jpg" alt="9.13 诺丁汉：林荫小路，树冠在头顶合拢，尽头亮着路灯。" loading="lazy" ></div><div class="cap" data-no="120"><span class="cap-meta">9.13 诺丁汉</span><span class="cap-desc">林荫小路，树冠在头顶合拢，尽头亮着路灯。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="121" src="assets/121_2025-09-15.jpg" alt="9.15 湖区：穿橙色外套站在湖边石头上，背后是阴天的湖。" loading="lazy" ></div><div class="cap" data-no="121"><span class="cap-meta">9.15 湖区</span><span class="cap-desc">穿橙色外套站在湖边石头上，背后是阴天的湖。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">061 / 074</span></div></section>
+<section class="page" data-p="62"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="122" src="assets/122_2025-09-15.jpg" alt="9.15 湖区：从高处看湖，云压得很低，岸边是绿色田野。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="122"><span class="cap-meta">9.15 湖区</span><span class="cap-desc">从高处看湖，云压得很低，岸边是绿色田野。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="123" src="assets/123_2025-09-15.jpg" alt="9.15 湖区：草坡上一条长椅，旁边一棵大树，天阴着。" loading="lazy" ></div><div class="cap" data-no="123"><span class="cap-meta">9.15 湖区</span><span class="cap-desc">草坡上一条长椅，旁边一棵大树，天阴着。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="124" src="assets/124_2025-09-15.jpg" alt="9.15 湖区：一只白羊站在草地上，回头看镜头。" loading="lazy" ></div><div class="cap" data-no="124"><span class="cap-meta">9.15 湖区</span><span class="cap-desc">一只白羊站在草地上，回头看镜头。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">062 / 074</span></div></section>
+<section class="page" data-p="63"><div class="inner mix-3 m3-col"><div class="m3-top"><img class="" data-no="125" src="assets/125_2025-09-15.jpg" alt="9.15 湖区：傍晚又看了一次湖，云层很厚，湖面发暗。" loading="lazy" ><div class="m3-cap"><div class="cap" data-no="125"><span class="cap-meta">9.15 湖区</span><span class="cap-desc">傍晚又看了一次湖，云层很厚，湖面发暗。</span></div></div></div><div class="m3-bot"><div class="vcard s"><div class="vcard-photo"><img class="" data-no="126" src="assets/126_2025-09-16.jpg" alt="9.16 湖区：一只黑白花羊躺在草地上，太阳晒着。" loading="lazy" ></div><div class="cap" data-no="126"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">一只黑白花羊躺在草地上，太阳晒着。</span></div></div><div class="vcard s"><div class="vcard-photo"><img class="" data-no="127" src="assets/127_2025-09-16.jpg" alt="9.16 湖区：山间小溪流过石头，水不深。" loading="lazy" ></div><div class="cap" data-no="127"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">山间小溪流过石头，水不深。</span></div></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">063 / 074</span></div></section>
+<section class="page" data-p="64"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="128" src="assets/128_2025-09-16.jpg" alt="9.16 湖区：走进绿色山谷，两边是树，远处山连着山。" loading="lazy" ></div><div class="cap" data-no="128"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">走进绿色山谷，两边是树，远处山连着山。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="129" src="assets/129_2025-09-16.jpg" alt="9.16 湖区：走累了坐在林间的木阶上，橙色外套很显眼。" loading="lazy" ></div><div class="cap" data-no="129"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">走累了坐在林间的木阶上，橙色外套很显眼。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="130" src="assets/130_2025-09-16.jpg" alt="9.16 湖区：草丛里有只羊，白身子，低着头。" loading="lazy" ></div><div class="cap" data-no="130"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">草丛里有只羊，白身子，低着头。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">064 / 074</span></div></section>
+<section class="page" data-p="65"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="131" src="assets/131_2025-09-16.jpg" alt="9.16 湖区：穿黄外套坐在山坡上，四周是枯黄的草。" loading="lazy" ></div><div class="cap" data-no="131"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">穿黄外套坐在山坡上，四周是枯黄的草。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="132" src="assets/132_2025-09-16.jpg" alt="9.16 湖区：山谷上空云很厚，远处能看见一点蓝天。" loading="lazy" ></div><div class="cap" data-no="132"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">山谷上空云很厚，远处能看见一点蓝天。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="133" src="assets/133_2025-09-16.jpg" alt="9.16 湖区：山坡上石楠发红，一层一层铺到远处。" loading="lazy" ></div><div class="cap" data-no="133"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">山坡上石楠发红，一层一层铺到远处。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">065 / 074</span></div></section>
+<section class="page" data-p="66"><div class="inner duo-h"><div class="hcard"><div class="hcard-photo"><img class="" data-no="134" src="assets/134_2025-09-16.jpg" alt="9.16 湖区：走到高处，山谷里的湖全露出来了。" loading="lazy" ></div><div class="cap" data-no="134"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">走到高处，山谷里的湖全露出来了。</span></div></div><div class="hcard"><div class="hcard-photo"><img class="" data-no="135" src="assets/135_2025-09-16.jpg" alt="9.16 湖区：穿绿外套站在山脊上，身后云在翻。" loading="lazy" ></div><div class="cap" data-no="135"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">穿绿外套站在山脊上，身后云在翻。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">066 / 074</span></div></section>
+<section class="page" data-p="67"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="136" src="assets/136_2025-09-16.jpg" alt="9.16 湖区：一个人走在山坡上，草已经黄了。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="136"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">一个人走在山坡上，草已经黄了。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">067 / 074</span></div></section>
+<section class="page" data-p="68"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="137" src="assets/137_2025-09-16.jpg" alt="9.16 湖区：山坡上是红色石楠，谷底还是绿的。" loading="lazy" ></div><div class="cap" data-no="137"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">山坡上是红色石楠，谷底还是绿的。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="138" src="assets/138_2025-09-16.jpg" alt="9.16 湖区：湖边一段山崖，水面很静。" loading="lazy" ></div><div class="cap" data-no="138"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">湖边一段山崖，水面很静。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="139" src="assets/139_2025-09-16.jpg" alt="9.16 湖区：阳光落进山谷，一半亮一半暗。" loading="lazy" ></div><div class="cap" data-no="139"><span class="cap-meta">9.16 湖区</span><span class="cap-desc">阳光落进山谷，一半亮一半暗。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">068 / 074</span></div></section>
+<section class="page" data-p="69"><div class="inner trio-v"><div class="vcard t"><div class="vcard-photo"><img class="" data-no="140" src="assets/140_2025-09-21.jpg" alt="9.21 多佛：穿橙外套站在崖边草坡上，海在身后。" loading="lazy" ></div><div class="cap" data-no="140"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">穿橙外套站在崖边草坡上，海在身后。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="141" src="assets/141_2025-09-21.jpg" alt="9.21 多佛：白色崖壁立在海里，顶上是绿草。" loading="lazy" ></div><div class="cap" data-no="141"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">白色崖壁立在海里，顶上是绿草。</span></div></div><div class="vcard t"><div class="vcard-photo"><img class="" data-no="142" src="assets/142_2025-09-21.jpg" alt="9.21 多佛：海面上一条小船，天有点灰。" loading="lazy" ></div><div class="cap" data-no="142"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">海面上一条小船，天有点灰。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">069 / 074</span></div></section>
+<section class="page" data-p="70"><div class="inner hero-full"><div class="hero-full-photo"><img class="" data-no="143" src="assets/143_2025-09-21.jpg" alt="9.21 多佛：一艘渡轮开过，海面很平。" loading="lazy" ></div><div class="hero-full-cap"><div class="cap big" data-no="143"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">一艘渡轮开过，海面很平。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">070 / 074</span></div></section>
+<section class="page" data-p="71"><div class="inner duo-v"><div class="vcard"><div class="vcard-photo"><img class="" data-no="144" src="assets/144_2025-09-21.jpg" alt="9.21 多佛：白崖从草坡一直斜到海里，天很蓝。" loading="lazy" ></div><div class="cap" data-no="144"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">白崖从草坡一直斜到海里，天很蓝。</span></div></div><div class="vcard"><div class="vcard-photo"><img class="" data-no="145" src="assets/145_2025-09-21.jpg" alt="9.21 多佛：远处的船和海，云在头顶堆着。" loading="lazy" ></div><div class="cap" data-no="145"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">远处的船和海，云在头顶堆着。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">071 / 074</span></div></section>
+<section class="page" data-p="72"><div class="inner duo-v"><div class="vcard"><div class="vcard-photo"><img class="" data-no="146" src="assets/146_2025-09-21.jpg" alt="9.21 多佛：一个人站在崖边草地上，面朝海。" loading="lazy" ></div><div class="cap" data-no="146"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">一个人站在崖边草地上，面朝海。</span></div></div><div class="vcard"><div class="vcard-photo"><img class="" data-no="147" src="assets/147_2025-09-21.jpg" alt="9.21 多佛：海边一条木长椅，空着，正对着海峡。" loading="lazy" ></div><div class="cap" data-no="147"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">海边一条木长椅，空着，正对着海峡。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">072 / 074</span></div></section>
+<section class="page" data-p="73"><div class="inner feature-v"><div class="feat-photo"><img class="" data-no="148" src="assets/148_2025-09-21.jpg" alt="9.21 多佛：坐在木椅上，背对镜头看海。" loading="lazy" ></div><div class="feat-side"><div class="feat-kicker">2025年9月</div><div class="feat-date">2025-09-21</div><div class="feat-rule"></div><div class="cap big" data-no="148"><span class="cap-meta">9.21 多佛</span><span class="cap-desc">坐在木椅上，背对镜头看海。</span></div></div></div><div class="chrome"><span class="ch-name">2025年9月</span><span class="ch-pg">073 / 074</span></div></section>
+<section class="page closing" data-p="74">
+        <div class="close-frame"></div>
+        <div class="close-bg"><img class="" data-no="148" src="assets/148_2025-09-21.jpg" alt="9.21 多佛：坐在木椅上，背对镜头看海。" loading="lazy" ></div>
+        <div class="close-veil"></div>
+        <div class="close-txt">
+          <div class="close-kicker">FIN</div>
+          <div class="close-lead">英国之行到此结束</div>
+          <div class="close-title">人生之路未完待续</div>
+          <div class="close-rule"></div>
+          <div class="close-meta">2024.09 — 2025.09 &nbsp;·&nbsp; 148 张</div>
+        </div></section>
+</div>
+<nav class="nav" id="nav">
+  <button class="nav-hd" id="nav-toggle" title="收起/展开章节目录"><span>章节</span><span class="nav-arrow" id="nav-arrow">‹</span></button>
+  <div class="nav-body" id="nav-body">
+  <button data-goto="3">01 2024年9—11月</button><button data-goto="13">02 2024年12月—2025年2月</button><button data-goto="30">03 2025年3—5月</button><button data-goto="44">04 2025年6—7月</button><button data-goto="52">05 2025年8月</button><button data-goto="60">06 2025年9月</button>
+  <div class="nav-pg" id="navpg">001 / 074</div>
+  </div>
+</nav>
+<script>window.IMG_RATIO = {"001": [4032, 3024], "002": [3072, 4096], "003": [4032, 3024], "004": [3072, 4096], "005": [3072, 4096], "006": [3072, 4096], "007": [3072, 4096], "008": [3072, 4096], "009": [3072, 4096], "010": [3072, 4096], "011": [3072, 4096], "012": [3072, 4096], "013": [3072, 4096], "014": [3072, 4096], "015": [4096, 3072], "016": [3072, 4096], "017": [4096, 3072], "018": [3072, 4096], "019": [3456, 4608], "020": [3072, 4096], "021": [3072, 4096], "022": [3072, 4096], "023": [3072, 4096], "024": [4032, 3024], "025": [3072, 4096], "026": [4096, 3072], "027": [4096, 3072], "028": [4096, 3072], "029": [4096, 3072], "030": [3072, 4096], "031": [3072, 4096], "032": [3072, 4096], "033": [4096, 3072], "034": [3072, 4096], "035": [4096, 3072], "036": [3072, 4096], "037": [3072, 4096], "038": [3072, 4096], "039": [4096, 3072], "040": [3072, 3840], "041": [4096, 3072], "042": [3072, 4096], "043": [5152, 7728], "044": [7728, 5152], "045": [7728, 5152], "046": [7728, 5152], "047": [4096, 3072], "048": [3048, 4064], "049": [3072, 4096], "050": [3072, 4096], "051": [4096, 3072], "052": [3072, 4096], "053": [3072, 4096], "054": [4096, 3072], "055": [3072, 4096], "056": [3072, 4096], "057": [4064, 3048], "058": [4096, 3072], "059": [3072, 4096], "060": [2762, 3682], "061": [3072, 4096], "062": [3072, 4096], "063": [3072, 4096], "064": [3072, 4096], "065": [3072, 4096], "066": [3072, 4096], "067": [3456, 4608], "068": [3072, 4096], "069": [4096, 3072], "070": [4096, 3072], "071": [4096, 3072], "072": [3072, 4096], "073": [4032, 3024], "074": [3072, 4096], "075": [3072, 4096], "076": [3072, 4096], "077": [3072, 4096], "078": [3072, 4096], "079": [3072, 4096], "080": [3072, 4096], "081": [4096, 3072], "082": [3072, 4096], "083": [4096, 3072], "084": [3072, 4096], "085": [3072, 4096], "086": [3072, 4096], "087": [3072, 4096], "088": [3072, 4096], "089": [3072, 4096], "090": [3072, 4096], "091": [3072, 4096], "092": [3072, 4096], "093": [2706, 3607], "094": [3072, 4096], "095": [4096, 3072], "096": [3072, 4096], "097": [3072, 4096], "098": [3072, 4096], "099": [3072, 4096], "100": [4096, 3072], "101": [4096, 3072], "102": [3072, 4096], "103": [3456, 4608], "104": [4096, 3072], "105": [3072, 4096], "106": [3072, 4096], "107": [3072, 4096], "108": [3024, 4032], "109": [3072, 4096], "110": [4096, 3072], "111": [4032, 3024], "112": [4032, 3024], "113": [4096, 3072], "114": [4096, 3072], "115": [3072, 4096], "116": [3072, 4096], "117": [3072, 4096], "118": [4096, 3072], "119": [3072, 4096], "120": [3072, 4096], "121": [4096, 3072], "122": [4096, 3072], "123": [3072, 4096], "124": [3072, 4096], "125": [4096, 3072], "126": [4096, 3072], "127": [3072, 4096], "128": [3072, 4096], "129": [3072, 4096], "130": [3072, 4096], "131": [3072, 4096], "132": [3072, 4096], "133": [3072, 4096], "134": [4096, 3072], "135": [4096, 3072], "136": [4096, 3072], "137": [3072, 4096], "138": [3072, 4096], "139": [3072, 4096], "140": [2918, 3891], "141": [3072, 4096], "142": [3072, 4096], "143": [4096, 3072], "144": [3072, 4096], "145": [3072, 4096], "146": [3036, 4049], "147": [3072, 4096], "148": [3072, 4096]};</script>
+<script>
+window.USER_CAPTIONS = {
+  "100": "7.13 诺丁汉：第一次单飞60公里，前往隔壁城市Derby。这辆车唯一不好的地方就是车座硬的离谱，虽然都很不推荐但是我还是加了一个坐垫，效果立竿见影变好。",
+  "101": "7.13 诺丁汉：归程途中终于见到种的农作物的田地，看上去像是小麦，已经收割后捆成了草垛。",
+  "102": "7.28 诺丁汉：Wollaton公园里一棵枯死的树，像手一样。",
+  "103": "7.31 诺丁汉：住的宿舍最遗憾的地方就是视野不够开阔，没有能看到夕阳的地方，错过了很多美景，只能通过对面窗户的反光一窥真容。",
+  "104": "8.2 牛津：牛津打卡，哈利波特很多地方都有在牛津取景。",
+  "105": "8.2 牛津：霍格沃茨大礼堂灵感来源",
+  "106": "8.2 牛津：一座塔楼，很有古朴的气息。",
+  "107": "8.2 牛津：魔法石里分院前楼梯取景地",
+  "108": "8.2 牛津：另一个视角",
+  "109": "8.2 牛津：路遇一座很漂亮的小楼。",
+  "110": "8.8 诺丁汉：另一个国家公园骑行，为了进这一个公园在一个社区迷了好几次路，最后居然是从别人家后院进来的。",
+  "111": "8.8 诺丁汉：与车合照，基本上每次出去骑行都要拍一张车的打卡。",
+  "112": "8.10 诺丁汉：公园叫Gedling，不大但是是一个小山坡。诺丁汉整个也是丘陵地带，从高远的地方看房子随地形起伏像波浪一样。",
+  "113": "8.15 诺丁汉：室友Aiden即将搬离宿舍，我们在宿舍楼下拍了最后一次合照。",
+  "114": "8.15 诺丁汉：还有在厨房里面，女生是Aiden的女朋友。",
+  "115": "8.16 诺丁汉：这一趟是去附近的Spring Lake划船，回来的路上不知道怎么一拍脑门，扛起车拍了这一张。",
+  "116": "8.25 诺丁汉：接近学习生活的结束，朋友们陆续回国了，摄于和一个朋友回国前最后搓的一顿饭的路上。",
+  "117": "8.26 诺丁汉：另一趟骑行，遇到两个骑马散步的人。",
+  "118": "8.27 诺丁汉：又一美丽晚霞",
+  "119": "9.13 诺丁汉：双一美丽晚霞",
+  "120": "9.13 诺丁汉：最后一次在Wollaton公园散步。",
+  "121": "9.15 湖区：湖区徒步，非常刺激的一趟旅程。第一天天气很差，刮大风偶尔下雨，我和朋友Aidan穿着冲锋衣就上山了。",
+  "122": "9.15 湖区：我的冲锋衣也是真够意思的，淋了几场大雨里面内胆还是干的。",
+  "123": "9.15 湖区：附近很多私人牧场，很多小羊。",
+  "124": "9.15 湖区：峰区同款造型羊。",
+  "125": "9.15 湖区：以为来湖区是来看湖，没想到主要是爬山。山也不是开发过的，走的都是像小溪一样的小路，山上的雨水就沿着小路上往下流，幸亏我的鞋也是带点防泼水的，两天下来袜子竟然还是基本干的。顺便一提我最喜欢的用了好久的伞就是在这座山上吹坏了，沉痛缅怀。",
+  "126": "9.16 湖区：一只边界看上去很柔和的羊。",
+  "127": "9.16 湖区：一条小溪，水特别清，可能正是雨季水流很大。",
+  "128": "9.16 湖区：绿色的山中一座红顶小屋非常的惹眼，要是前面的树没有挡住就好了。",
+  "129": "9.16 湖区：这真是走进森林了，看到有一颗倒下的树，觉得坐在上面拍一张应该很有范。",
+  "130": "9.16 湖区：在山上灌木丛中经常藏着有羊，走进了也很难发现。",
+  "131": "9.16 湖区：爬山的过程中遇到一对老夫妻，他们爬的很快，没一会就超过了我们。非常和蔼的一对爷爷奶奶，在获得同意之后拍下了这张。",
+  "132": "9.16 湖区：第二天运气还好，偶尔还有阳光透过云层照下来，看到了以前只在内蒙古草原上见到的场景。下方草坪也是绿的喜人。",
+  "133": "9.16 湖区：左下角就是我们走的像小溪一样的路。",
+  "134": "9.16 湖区：这里可以远窥到远处的温德米尔湖。",
+  "135": "9.16 湖区：本来想在这里用朋友的无人机拍一个旱地拔葱，但是并没有成功。",
+  "136": "9.16 湖区：这个时候已经有点轻微迷路了，山上信号不好，谷歌导航根本认不清有路，只能朝着大概的方向走。前面的好多地方也和沼泽一样，刚下完雨，到处都是泥坑。最惊险的一段甚至需要从几乎垂直的悬崖上爬下来，然后淌过一条小溪，下山之后回想还是有点后怕。",
+  "137": "9.16 湖区：不知道是不是因为山上海拔变化，近处很多红色的植物，和远处翠绿的草原形成了鲜明的对比。",
+  "138": "9.16 湖区：爬山的时候还遇到了有战斗机在飞行训练，飞得很低在山间穿过，可惜没有拍到。",
+  "139": "9.16 湖区：另一个视角的山谷，阳光更多了。",
+  "140": "9.21 多佛：在英的最后一趟旅程，多佛白崖。忽然发现几乎所有的出境照片都是穿的这个冲锋衣啊。",
+  "141": "9.21 多佛：多佛白崖不如七姐妹白崖好看，但是朋友去过七姐妹了，于是就来了多佛。这一天运气也非常的不错，大晴天，映的海面也非常好看。",
+  "142": "9.21 多佛：对岸就是法国，这边有一个港口，很多车辆乘船直接前往法国。",
+  "143": "9.21 多佛：大船小船非常繁忙。",
+  "144": "9.21 多佛：站在制高点俯瞰。",
+  "145": "9.21 多佛：海边真的很好。还有一个我们当时都很好奇的就是为什么海水的颜色不一样。",
+  "146": "9.21 多佛：一张艺术照",
+  "147": "9.21 多佛：海鸥海鸥你也要休息吗？",
+  "148": "9.21 多佛：轮到我坐了。",
+  "001": "9.24 诺丁汉：落地第一天，刚到宿舍，第一印象是还不赖。这就是即将生活一年的地方。SIL-056D, Sillitoe Court - Block 8, Raleigh Park, NG7 2JZ",
+  "002": "9.24 诺丁汉：诺丁汉大学标志，大学公园校区必去打卡点。",
+  "003": "9.24 诺丁汉：公寓的厨房，6人共用，面积很大，里面的沙发很舒服，是后面我们宿舍聚会的绝佳场所。",
+  "004": "9.25 诺丁汉：诺丁汉市中心，议会大厅，不过从来没进到里面过，只是远观。",
+  "005": "9.28 诺丁汉：Wollaton Park，Wollaton Hall。公寓附近一个非常大的公园，我非常喜欢。同时也是蝙蝠侠中韦恩庄园的取景地。",
+  "006": "10.6 诺丁汉：一年一度的鹅市，大概就是小吃街加游乐场。图中为我的室友Aiden。",
+  "007": "10.11 诺丁汉：Jubilee校区，我喜欢叫猪不理。这是泡面桶图书馆，里面是螺旋状上升的，上顶层不走中间楼梯或者电梯简直要转死人。期末的时候来自习一下还是很不错的，尤其是天气好的时候。",
+  "008": "10.12 诺丁汉：据说是市中心的一个酒吧，也是从来没去过，只是觉得这个建筑非常有风格，很好看。",
+  "009": "10.12 诺丁汉：议会大厅钟楼正面照，这次天气比较好。这个钟楼每半个小时敲一次钟，声音很响，在很远都能听见。",
+  "010": "10.23 伯明翰：第一次去到其他城市，这是伯明翰的火车站，也是我觉得拍的最人文艺术的一张照片了。",
+  "011": "10.26 诺丁汉：去市中心要翻过一个大坡，路过时发现这棵树特别好看，地上落了一层落叶。",
+  "012": "10.26 诺丁汉：公寓附近一个不知名小公园，正值秋天落叶，草地上黄绿对比非常好看。",
+  "013": "10.27 诺丁汉：Wollaton Park里有很多鹿，这是第一次和鹿近距离接触。公园里还有一个非常形象的警告牌，说鹿很有攻击性，尤其是繁殖季，需要至少离50米远，就是两个火车厢这么长。",
+  "014": "10.29 诺丁汉：晚上的泡面桶，11月左右英国下午四五点就已经天黑了，这张照片拍摄于英国时间下午6点。",
+  "015": "11.13 诺丁汉：市中心另一个比较有特色的建筑，但是不知道是啥。",
+  "016": "11.18 诺丁汉：初雪，下得很大，但是刚到英国还没太有安全感，也没人结伴，没敢晚上出去玩。",
+  "017": "11.20 诺丁汉：雪后初晴出门散步，到大学公园。",
+  "018": "11.20 诺丁汉：国外对草坪真的很看重，我是第一次见到雪后还有这么绿的草坪，很新鲜。",
+  "019": "11.20 诺丁汉：色彩非常丰富的一张",
+  "020": "11.20 诺丁汉：英国的松鼠也特别多，也是我第一次有机会观察它们。松鼠跑起步来特别轻盈，简直和没有重力一样。",
+  "021": "11.20 诺丁汉：仍然是色彩非常丰富的一张。图中是同学Aidan，和室友差一个字母。这天正好穿的红色衣服，颜色对比非常鲜明。",
+  "022": "11.20 诺丁汉：当天出门最喜欢的一张，也是某种意义上的金光穿洞了？这是学校类似行政楼功能的一片区域。",
+  "023": "11.20 诺丁汉：下午3点36分，已经接近日落了。雪地配合阳光星芒，是我这天第二喜欢的照片。",
+  "024": "12.20 诺丁汉：第一次宿舍聚餐，在一个越南餐馆里。我还是忘不掉一碗越南粉要快20镑的震撼。图中从左到右分别是Jeremy，我，Will，Aiden以及Pram。",
+  "025": "12.22 伦敦：伦敦St Pancras railway station，在王国十字火车站的旁边，从王国十字下车后第一眼看到非常英式的建筑。",
+  "026": "12.22 伦敦：大英博物馆正门。",
+  "027": "12.22 伦敦：拍于下午4点48分，伦敦比较现代化的区域。",
+  "028": "12.22 伦敦：作为国际大都市我感觉很一般，但是你说历史与现代共存我还是认可的。",
+  "029": "12.22 伦敦：塔桥",
+  "030": "12.22 伦敦：大本钟",
+  "031": "12.23 伦敦：在伦敦的第二天，酒店外面。我们图便宜住在伦敦很偏的地方，早上出门还是晴天，到市中心就又成阴天了。",
+  "032": "12.23 伦敦：要不怎么说伦敦忧郁呢，又是阴天又是天黑早的，这谁不忧郁。",
+  "033": "12.23 伦敦：摄政街天使灯，伦敦圣诞季的标志灯饰。据说很多人在这拍照被偷手机，我的荣耀看来是没人稀罕。",
+  "034": "12.25 诺丁汉：Wollaton公园中间是一个小山坡，这是我经常跑步走的一条路。冬天叶子都掉光了，但是草地仍然是绿的。",
+  "035": "12.25 诺丁汉：Wollaton Hall近照，天气好的时候来公园晒太阳简直是享受。记得当时诺丁汉连续三个月没有一天晴天，难得遇见晴天必须要出门享受一下。",
+  "036": "1.2 塞尔维亚：靶场射击，第一次打真枪，手枪步枪散弹玩了个遍，价格也很便宜，是挺爽的。",
+  "037": "1.2 塞尔维亚：贝尔格莱德泽蒙小镇的一座教堂？记得不是太清楚了。",
+  "038": "1.2 塞尔维亚：教堂的另一个视角，这一张的角度更好一点。",
+  "039": "1.2 塞尔维亚：日落时候从小山顶俯瞰城市，雾蒙蒙的甚至很像清晨。",
+  "040": "1.2 塞尔维亚：在塞尔维亚最喜欢的一张，颜色非常梦幻。",
+  "041": "1.4 黑山：第二程来到了黑山，这是从住的民宿阳台拍摄的。这一天运气很好，到的第一天还在阴天下雨，这一天天气完全放晴了。",
+  "042": "1.4 黑山：这是峡湾地貌，是中国唯一没有的地貌。海边耸立着高山，山顶甚至过了雪线，看着很震撼。",
+  "043": "1.4 黑山：下面四张都是用同学的相机富士XT5拍摄的，颜色非常有特色。相机拍出来就是跟手机不一样，一眼就能看出差距。",
+  "044": "1.4 黑山：这四张中我最喜欢的一张，当时在海边随手一拍，但是回看后非常有梦幻的感觉，海鸥的模糊正好给图片赋予了动感，整张图片的光感也非常好。",
+  "045": "1.4 黑山：海水非常的清，当时的气温也很宜人，从又阴又冷的英国到了这里简直是享受，让我认为黑山真是一个很适合度假的地方。",
+  "046": "1.4 黑山：这一天的项目是乘船出海观光，这是在船上排到对岸的小镇，橘红色的斜顶很有地中海的风格，红色的小船也起到了很好的点缀之意。",
+  "047": "1.5 黑山：这一天前往黑山的另一个滨海城市布德瓦，玩了一个以前从来没想过自己会进行的活动——滑翔伞。这是在天上拍的大海，已经能微微看出地球的弧形了。",
+  "048": "1.5 黑山：和教练在天上的合照，当时已经面露难色了。没想到玩这个也会晕车，而且晕的厉害，后面有一个螺旋的特技动作两下给我干不行了赶紧喊停，下来直接哕了。",
+  "049": "1.5 黑山：逛完小城在海边的酒吧休息，看到了非常美丽的落日。这张照片拍摄于下午4点19，怎么这些地方天黑的都这么早。",
+  "050": "1.5 黑山：4点31，海绵也被映成橙色了。布德瓦这里还有一个给我留下的印象就是这里的猫猫很多，所有人对猫猫都非常友好，可惜这次没有选进猫猫照片。",
+  "051": "1.6 黑山：黑山最后一天，又变成了阴天。海面上泛着一层薄雾，也别有一番风味。",
+  "052": "1.6 黑山：码头上一个遛狗的人，可惜我的焦不够长，再拉进一点就好了。",
+  "053": "1.6 黑山：在古城中转圈发现一处很有意思的房子。",
+  "054": "1.6 黑山：下午去爬了山，总共三百米左右的爬升，大多是很高的台阶，可能是因为上的比较快，还差一点到顶的时候我就已经浑身虚汗，在上一点强度就要哕出来了。这也成了我回去之后下定决心要运动的原因。",
+  "055": "1.25 诺丁汉：又是一个晴天来到Wollaton公园，可以看出我很喜欢了。",
+  "056": "2.27 诺丁汉：二月回归上课，没有留下太多有意思的照片，大多都是课堂和做饭。这是下课回家路上的抓拍。",
+  "057": "3.8 诺丁汉：又一次宿舍聚会，这次加入了朋友Aidan。英国人最大的爱好就是去酒吧喝一杯，也是入乡随俗了。",
+  "058": "3.15 诺丁汉：开春之后白天时间逐渐变长，晴天也变得多了起来。逐渐进入了英国最宜人的时候。",
+  "059": "3.18 诺丁汉：春暖花开，在猪不理校区旁有很多樱花树，抓住了一个非常好的晴天拍到了这一张，后面很快天气变差刮风下雨，樱花很快就落完了。",
+  "060": "3.18 诺丁汉：专门走了和平时回家不同的一条路去看樱花，没想到还有惊喜，遇到了这一只非常酷的猫猫在床边晒太阳。",
+  "061": "3.19 峰区：在英国的第二次旅行，来到了很有名的峰区徒步。跑步锻炼了两个月后，体力明显有在变好。",
+  "062": "3.19 峰区：峰区必去打卡点，实际上全是中国人来。真实高度下面也就是几米高，卡视角达到了这种效果。",
+  "063": "3.19 峰区：图中遇到了徒手攀岩的小伙，获得允许后给他拍了一张，非常帅。",
+  "064": "3.19 峰区：他们应该是一个攀岩社团，在这里练习。",
+  "065": "3.19 峰区：峰区行中我最喜欢的一张，风景非常好看，我的黄色冲锋衣也很应景。",
+  "066": "3.19 峰区：遇到的一只摆pose的山羊，实际上是在提防我们。",
+  "067": "3.31 诺丁汉：依旧是Wollaton公园，另一条上山坡的小路。",
+  "068": "3.31 诺丁汉：拍到了一个推着婴儿车的母亲的剪影。第一次来这里就注意到了这个构图，这次终于实现了。",
+  "069": "4.7 林肯：在英最正确的一个决策，在eBay上捡漏只用35镑购入了这辆非常好的美利达公路车，虽然到最后也没搞清楚具体型号是什么，但是这个车非常的好骑，也带我去了很多地方。我和朋友Aidan一起坐火车来到林肯自提，之后80公里骑行回到诺丁汉。",
+  "070": "4.7 林肯：这是我第一次骑公路车，车码是xl的，很适合我。整个车很轻，我按照之前抬山地车的印象搬它的时候直接给抬飞了。比较下来比朋友在诺丁汉本地车店买的二手车质量好很多，给朋友酸坏了。",
+  "071": "4.7 诺丁汉：骑行回家的路上，见到了很多英国的乡村风景。这么多地，全是草坪和牧场。",
+  "072": "4.10 曼彻斯特：来到曼彻斯特申请申根签，之后简单转了转曼城。这是教堂里的一扇窗。",
+  "073": "4.13 波士顿：和朋友以前来到波士顿参加马拉松比赛，这个时候我10公里已经可以跑进一个小时了。英国有一个非常好的点就是自行车可以直接推上火车，有了自行车以后我们的活动一下子就变得方便了很多。",
+  "074": "4.15 诺丁汉：下课路上再次偶遇酷猫",
+  "075": "4.27 诺丁汉：依旧是Wollaton公园，这是另一个入口。临近五月，树叶已经茂盛起来了。",
+  "076": "4.27 诺丁汉：Wollaton Hall的背面，依然是非常讨喜的大草坪，让人心情愉悦。",
+  "077": "5.6 诺丁汉：这是我住的宿舍的标志，我住在视角方向再向里一点。",
+  "078": "5.13 巴黎：第二次也是最后一次出国旅行，这次前往巴黎。英国前往欧洲国家非常的方便和便宜，伦敦飞巴黎的机票甚至比诺丁汉到伦敦的火车还要便宜很多，但是我的申根签只给下了45天，而且正好卡在考试月，无奈只好挤出两天时间游览一下巴黎。右下角的白色海岸就是多佛白崖，也就是后面我的最后一趟旅程。",
+  "079": "5.13 巴黎：落地找到酒店吃完饭就快十点了，天还没完全黑透，于是决定先来瞻仰一下埃菲尔铁塔。拍摄于晚上11点40分",
+  "080": "5.14 巴黎：来巴黎怎么能不去看一眼蒙娜丽莎。",
+  "081": "5.14 巴黎：卢浮宫广场，灾难片必毁场景之一。",
+  "082": "5.14 巴黎：白天的埃菲尔铁塔，远观还是很酷的。",
+  "083": "5.15 巴黎：凯旋门，门前香榭丽舍大道确实笔直一条。",
+  "084": "5.15 巴黎：这是真金吗，镀金也算？",
+  "085": "5.28 诺丁汉：绿意盎然",
+  "086": "5.30 诺丁汉：巨大一朵云",
+  "087": "5.30 诺丁汉：宿舍前的马路",
+  "088": "6.13 诺丁汉：ATTENBOROUGH自然保护区骑行，遇到一直猥琐苍鹭。",
+  "089": "6.13 诺丁汉：保护区环境很好，还有很多专门的观鸟房，是一个小木屋开一个小窗户，很多扛着长枪大炮的人也喜欢来这。",
+  "090": "6.19 诺丁汉：诺丁汉特伦特河边，这里还见过有人滑皮划艇。",
+  "091": "6.19 诺丁汉：诺丁汉附近还有一个估计是专门铁三的场地，第一次转到那边的时候刚好在马拉松比赛，后来再去的时候发现这里直直的专门是用来游泳的，水里还有很多鸭子，这水质能合格吗。",
+  "092": "6.29 诺丁汉：Wollaton公园里一直小鹿，鹿跑起来也很灵动。",
+  "093": "6.30 诺丁汉：又一张我很喜欢的照片。摄于晚上9点46分，当时我还不知道公园晚上有关门时间，想着天都没黑就准备悠闲地逛公园去，直到有个人告诉我快关门了我才往外走，本来想走小门出结果发现小门已经锁了，返回大门发现大门也锁了，转了半天也没发现哪里能出去，都准备报警了。最后忽然想到以前绕着公园跑步的时候看到有个地方的围墙比较矮，找到后尝试几次最终翻墙逃脱。",
+  "094": "6.30 诺丁汉：摄于晚上10点，仍在悠闲中，不知道自己已然被困。",
+  "095": "7.5 诺丁汉：翻地图偶然发现诺丁汉附近有一个叫哥谭的小镇，于是骑车前往打卡。",
+  "096": "7.9 诺丁汉：傍晚大学公园散步。诺丁汉大学一共有几个校区，我主要活动的就是park university校区，也就是大学公园，以及猪不理。",
+  "097": "7.9 诺丁汉：这貌似是一个宿舍楼，遇到了这一盏很有氛围感的灯。",
+  "098": "7.9 诺丁汉：这条路也是到现在才第一次转到，大学公园校区确实挺大的。",
+  "099": "7.9 诺丁汉：晚上10点43分，看着还像才7点。这个时候的天气非常爽。"
+};
+
+</script>
+<script>
+window.LAYOUT = {
+  "104": {
+    "x": 599.75,
+    "y": 34,
+    "w": 449.2,
+    "h": 336.9,
+    "dx": 0,
+    "dy": 0,
+    "tw": 449.2,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "105": {
+    "x": 44.9,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 473.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "106": {
+    "x": 706.55,
+    "y": 414.3,
+    "w": 235.6,
+    "h": 314.2,
+    "dx": 199,
+    "dy": -186.6,
+    "tw": 121.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "112": {
+    "x": 111.4,
+    "y": 22,
+    "w": 900.3,
+    "h": 675.2,
+    "dx": -0.04999999999998295,
+    "dy": 0,
+    "tw": 754.0012211433681,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "113": {
+    "x": 84.78,
+    "y": 29,
+    "w": 449.2,
+    "h": 336.9,
+    "dx": 0,
+    "dy": 0,
+    "tw": 449.2,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "114": {
+    "x": 116.82,
+    "y": 411.7,
+    "w": 385.1,
+    "h": 288.8,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 385.1,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "115": {
+    "x": 573.5,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 519.6001960960153,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "116": {
+    "x": 40.3,
+    "y": 22,
+    "w": 509,
+    "h": 678.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 530,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "117": {
+    "x": 573.8,
+    "y": 22,
+    "w": 509,
+    "h": 678.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "118": {
+    "x": 111.4,
+    "y": 22,
+    "w": 900.3,
+    "h": 675.2,
+    "dx": -0.04999999999998295,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "119": {
+    "x": 664.770057937459,
+    "y": 30.79993314908569,
+    "w": 247.9,
+    "h": 330.6,
+    "dx": 209.99995097599617,
+    "dy": -186.3,
+    "tw": 123.9,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "120": {
+    "x": 26.65,
+    "y": 21.05,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": -0.1,
+    "tw": 479.1,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "121": {
+    "x": 587.3301069614629,
+    "y": 380.9999955432724,
+    "w": 405.7999153221752,
+    "h": 304.3499364916314,
+    "dx": 0,
+    "dy": -2,
+    "tw": 405.7999153221752,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "122": {
+    "x": 44.4,
+    "y": 20,
+    "w": 427.2,
+    "h": 320.4,
+    "dx": 0,
+    "dy": 0,
+    "tw": 449.2,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "123": {
+    "x": 126.2,
+    "y": 382.2999955432724,
+    "w": 263.5999732596343,
+    "h": 351.4992225031102,
+    "dx": 213.99986184144376,
+    "dy": -204.75,
+    "tw": 115.59931366394642,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "124": {
+    "x": 550.35,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 451.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "125": {
+    "x": 112.4,
+    "y": 20.999982173089517,
+    "w": 389.19973259634276,
+    "h": 291.899799447257,
+    "dx": 0,
+    "dy": 0,
+    "tw": 389.19973259634276,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "126": {
+    "x": 114.45,
+    "y": 411.7,
+    "w": 385.1,
+    "h": 288.8,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 385.1,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "127": {
+    "x": 571.25,
+    "y": 20.95,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 468.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "136": {
+    "x": 116.40002228363811,
+    "y": 20.99999554327238,
+    "w": 875.2998885818095,
+    "h": 656.4506106524913,
+    "dx": -0.04999999999998295,
+    "dy": -1,
+    "tw": 870.001738123772,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "146": {
+    "x": 40.3,
+    "y": 22,
+    "w": 508.8,
+    "h": 678.6,
+    "dx": 0.09999999999999432,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "147": {
+    "x": 573.8,
+    "y": 22,
+    "w": 509,
+    "h": 678.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "001": {
+    "x": 605.55,
+    "y": 12.999968802906656,
+    "w": 449.2,
+    "h": 336.9,
+    "dx": 0,
+    "dy": 0,
+    "tw": 415.1998484712609,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "002": {
+    "x": 47.75,
+    "y": 20.95,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 463.6001515287391,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "039": {
+    "x": 611.05,
+    "y": 24,
+    "w": 449.9,
+    "h": 337.4,
+    "dx": 0,
+    "dy": 0,
+    "tw": 449.9,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "040": {
+    "x": 47.35,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0.05,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "013": {
+    "x": 60.300075764369545,
+    "y": 24.000013370182863,
+    "w": 493.9999286923581,
+    "h": 658.6665715898108,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "016": {
+    "x": 26.8,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 448.9,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "014": {
+    "x": 690.42,
+    "y": 24,
+    "w": 237.1,
+    "h": 316.2,
+    "dx": 0,
+    "dy": 0,
+    "tw": 237.1,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "018": {
+    "x": 650.42,
+    "y": 398,
+    "w": 251.1,
+    "h": 334.9,
+    "dx": 223,
+    "dy": -205.45,
+    "tw": 163.1,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "024": {
+    "x": 22,
+    "y": 138.8,
+    "w": 592.4,
+    "h": 444.4,
+    "dx": 0,
+    "dy": 0,
+    "tw": 528.0002139229258,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "025": {
+    "x": 693.67,
+    "y": 36.3,
+    "w": 270.6,
+    "h": 360.8,
+    "dx": 195,
+    "dy": -236,
+    "tw": 134.6000623941867,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "026": {
+    "x": 636.42,
+    "y": 411.7,
+    "w": 385.1,
+    "h": 288.8,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 385.1,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "033": {
+    "x": 594.4,
+    "y": 22.999977716361897,
+    "w": 438.19995097599616,
+    "h": 328.6499632319971,
+    "dx": 0,
+    "dy": 0,
+    "tw": 438.19995097599616,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "034": {
+    "x": 56.500075764369555,
+    "y": 20.95,
+    "w": 505.9999821730895,
+    "h": 674.6666428974527,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 598.0005258938593,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "035": {
+    "x": 633.45,
+    "y": 412.7000044567276,
+    "w": 360.0998885818095,
+    "h": 270.0515393986668,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 402.1000757643696,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "048": {
+    "x": 695.1559729188273,
+    "y": 121.99066222085158,
+    "w": 376.18396676566505,
+    "h": 501.57862235422004,
+    "dx": 0,
+    "dy": 0,
+    "tw": 376.18396676566505,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "047": {
+    "x": 40.99585406610262,
+    "y": 164.71629900077954,
+    "w": 585.5032683987993,
+    "h": 439.12745129909945,
+    "dx": 0,
+    "dy": 0,
+    "tw": 546.000294144023,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "051": {
+    "x": 568.25,
+    "y": 28,
+    "w": 449.2,
+    "h": 336.9,
+    "dx": 0,
+    "dy": 0,
+    "tw": 449.2,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "052": {
+    "x": 29.15,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 448.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "053": {
+    "x": 674.05,
+    "y": 412.3,
+    "w": 237.6,
+    "h": 316.8,
+    "dx": 212.99994651926855,
+    "dy": -188.90000445672763,
+    "tw": 125.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "057": {
+    "x": 93.5,
+    "y": 21.00000445672762,
+    "w": 449.2,
+    "h": 336.9,
+    "dx": 0,
+    "dy": 0,
+    "tw": 510,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "059": {
+    "x": 580.25,
+    "y": 20.95,
+    "w": 494.9999331490857,
+    "h": 659.9999108654475,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "058": {
+    "x": 129.5,
+    "y": 417,
+    "w": 378,
+    "h": 283,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 475,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "072": {
+    "x": 33.55,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 470.9,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "081": {
+    "x": 609.8816691605988,
+    "y": 26.99219195672762,
+    "w": 449.2342122395833,
+    "h": 336.9256591796875,
+    "dx": 0,
+    "dy": 0,
+    "tw": 449.2342122395833,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "082": {
+    "x": 49.95,
+    "y": 20.95,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0.1,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "094": {
+    "x": 39.85,
+    "y": 21,
+    "w": 510,
+    "h": 680,
+    "dx": 0,
+    "dy": 0,
+    "tw": 463.9,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "095": {
+    "x": 592.2,
+    "y": 28,
+    "w": 421.6,
+    "h": 316.2,
+    "dx": 0,
+    "dy": 0,
+    "tw": 421.6,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "003": {
+    "x": 635.95,
+    "y": 408.2999688029067,
+    "w": 388.4,
+    "h": 291.3,
+    "dx": 0,
+    "dy": 0,
+    "tw": 526.4006150284116,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "015": {
+    "x": 619,
+    "y": 416,
+    "w": 380,
+    "h": 285,
+    "dx": 0,
+    "dy": -3,
+    "tw": 380,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "017": {
+    "x": 563.57,
+    "y": 26,
+    "w": 424.8,
+    "h": 318.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 424.8,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "041": {
+    "x": 653.8,
+    "y": 410.3000044567276,
+    "w": 364.3998930385371,
+    "h": 273.29991977890285,
+    "dx": 0,
+    "dy": 0,
+    "tw": 368.39991086544757,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "073": {
+    "x": 599.6,
+    "y": 26,
+    "w": 368.7997504232533,
+    "h": 276.59981281743995,
+    "dx": 0,
+    "dy": 0,
+    "tw": 368.7997504232533,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "074": {
+    "x": 664.5,
+    "y": 382,
+    "w": 239,
+    "h": 318.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 239,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "096": {
+    "x": 690,
+    "y": 385.00001337018284,
+    "w": 225.99994206254092,
+    "h": 301.270215653245,
+    "dx": 0,
+    "dy": -3,
+    "tw": 346.0004768698554,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "029": {
+    "x": 111.4,
+    "y": 22,
+    "w": 900.3,
+    "h": 675.2,
+    "dx": -0.04999999999998295,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "042": {
+    "x": 40.3,
+    "y": 22,
+    "w": 498.9999554327238,
+    "h": 665.2679170071639,
+    "dx": 0,
+    "dy": 0,
+    "tw": 506.00011587491815,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "043": {
+    "x": 602,
+    "y": 22,
+    "w": 442.3999554327238,
+    "h": 663.5999331490857,
+    "dx": 0,
+    "dy": -2,
+    "tw": 442.3999554327238,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "044": {
+    "x": 55.1,
+    "y": 22,
+    "w": 1012.8,
+    "h": 675.2,
+    "dx": 0,
+    "dy": 0,
+    "tw": 884.0018005179587,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "049": {
+    "x": 40.3,
+    "y": 22,
+    "w": 494.99993760581333,
+    "h": 659.9350838100294,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "050": {
+    "x": 573.8,
+    "y": 22,
+    "w": 494.99993760581333,
+    "h": 659.9350838100294,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "055": {
+    "x": 573.8,
+    "y": 22,
+    "w": 509,
+    "h": 678.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "071": {
+    "x": 111.4,
+    "y": 22,
+    "w": 900.3,
+    "h": 675.2,
+    "dx": -0.04999999999998295,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "083": {
+    "x": 639.6,
+    "y": 409.3,
+    "w": 388.4,
+    "h": 291.3,
+    "dx": 0,
+    "dy": 0,
+    "tw": 388.4,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "084": {
+    "x": 40.3,
+    "y": 22,
+    "w": 509,
+    "h": 678.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "085": {
+    "x": 573.8,
+    "y": 22,
+    "w": 509,
+    "h": 678.6,
+    "dx": 0,
+    "dy": 0,
+    "tw": 480,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "045": {
+    "x": 55.86627197265625,
+    "y": 25.9921875,
+    "w": 1011.2625732421875,
+    "h": 674.175048828125,
+    "dx": 0,
+    "dy": -3,
+    "tw": 758.0012389702786,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "046": {
+    "x": 55.86627197265625,
+    "y": 25.990234375,
+    "w": 1011.2625732421875,
+    "h": 674.175048828125,
+    "dx": 0,
+    "dy": -3,
+    "tw": 842.0016133353987,
+    "mode": "below",
+    "sdx": 0,
+    "sdy": 0
+  },
+  "056": {
+    "x": 143.74610900878906,
+    "y": 25.9921875,
+    "w": 535.5028381347656,
+    "h": 714.0037841796875,
+    "dx": 0,
+    "dy": 0,
+    "tw": 195.33470108826754,
+    "mode": "side",
+    "sdx": 671.9181060791016,
+    "sdy": 392.826171875
+  }
+};
+
+</script>
+<script>
+
+/* 只读排版应用：把已确认的布局(window.LAYOUT)应用到页面，无任何编辑能力 */
+(function () {
+  const GAP = 4, MAXCAP = 480;
+  const IMG_RATIO = window.IMG_RATIO || {};
+  const layout = Object.assign({}, window.LAYOUT || {});
+  const pages = [...document.querySelectorAll('.page')];
+  pages.forEach(page => {
+    const inner = page.querySelector('.inner');
+    if (!inner) return;
+    const pRect = page.getBoundingClientRect();
+    const rel = r => ({ x: r.left - pRect.left, y: r.top - pRect.top, w: r.width, h: r.height });
+
+    const imgs = [...inner.querySelectorAll('img[data-no]')].map(img => {
+      const no = img.dataset.no;
+      const box = rel(img.getBoundingClientRect());
+      const ratio = IMG_RATIO[no] ? IMG_RATIO[no][0] / IMG_RATIO[no][1]
+                                  : (img.naturalWidth && img.naturalHeight
+                                     ? img.naturalWidth / img.naturalHeight : 4 / 3);
+      let dw, dh;
+      if (box.w / box.h > ratio) { dh = box.h; dw = box.h * ratio; }
+      else { dw = box.w; dh = box.w / ratio; }
+      return { no, img, disp: { x: box.x + (box.w - dw) / 2, y: box.y + (box.h - dh) / 2, w: dw, h: dh } };
+    });
+    const capNode = {};
+    inner.querySelectorAll('.cap[data-no]').forEach(c => { capNode[c.dataset.no] = c; });
+    const sides = [...inner.querySelectorAll('.feat-side, .hero-wide-side')].map(s => ({
+      node: s, box: rel(s.getBoundingClientRect()),
+      kids: [...s.children].filter(k => !k.classList.contains('cap')).map(k => ({
+        node: k, box: rel(k.getBoundingClientRect())
+      }))
+    }));
+
+    const canvas = document.createElement('div');
+    canvas.className = 'ecanvas';
+    canvas.style.cssText = 'position:absolute;inset:0;pointer-events:none;';
+    page.appendChild(canvas);
+
+    imgs.forEach(({ no, img, disp }) => {
+      const cap = capNode[no];
+      if (!cap) return;
+      const capBox = rel(cap.getBoundingClientRect());
+      const capCx = capBox.x + capBox.w / 2;
+      const imgCx = disp.x + disp.w / 2;
+      const isBelow = Math.abs(capCx - imgCx) < disp.w * 0.65 && capBox.y >= disp.y + disp.h * 0.6;
+      const tw = isBelow ? Math.min(disp.w, MAXCAP) : capBox.w;
+      const sideDx = isBelow ? 0 : capBox.x - disp.x;
+      const sideDy = isBelow ? 0 : capBox.y - disp.y;
+      const def = {
+        x: disp.x, y: disp.y, w: disp.w, h: disp.h,
+        dx: 0, dy: 0, tw, mode: isBelow ? 'below' : 'side', sdx: sideDx, sdy: sideDy
+      };
+      const s = Object.assign({}, def, layout[no] || {});
+
+      img.style.cssText = `position:absolute;left:${s.x}px;top:${s.y}px;` +
+        `width:${s.w}px;height:${s.h}px;object-fit:fill;margin:0;max-width:none;pointer-events:none;`;
+      canvas.appendChild(img);
+
+      cap.style.cssText += `position:absolute;margin:0;max-width:none;` +
+        `box-sizing:border-box;pointer-events:none;` +
+        (isBelow ? '' : `align-items:flex-start;text-align:left;`);
+      const g = s.mode === 'side'
+        ? { left: s.x + s.sdx + s.dx, top: s.y + s.sdy + s.dy, w: s.tw }
+        : { left: s.x + (s.w - (s.tw || Math.min(s.w, MAXCAP))) / 2 + s.dx,
+            top: s.y + s.h + GAP + s.dy, w: s.tw || Math.min(s.w, MAXCAP) };
+      cap.style.left = g.left + 'px'; cap.style.top = g.top + 'px'; cap.style.width = g.w + 'px';
+      canvas.appendChild(cap);
+    });
+
+    sides.forEach(s => {
+      const bw = parseFloat(getComputedStyle(s.node).borderLeftWidth) || 0;
+      s.node.style.cssText += `position:absolute;left:${s.box.x}px;top:${s.box.y}px;` +
+        `width:${s.box.w}px;height:${s.box.h}px;margin:0;pointer-events:none;display:block;`;
+      s.kids.forEach(k => {
+        k.node.style.cssText += `position:absolute;left:${k.box.x - s.box.x - bw}px;` +
+          `top:${k.box.y - s.box.y}px;width:${k.box.w}px;height:${k.box.h}px;margin:0;`;
+      });
+      canvas.appendChild(s.node);
+    });
+    inner.style.display = 'none';
+  });
+})();
+
+</script>
+<script>
+
+const pages=[...document.querySelectorAll('.page')];
+const navpg=document.getElementById('navpg');
+const nav=document.getElementById('nav');
+let cur=0;
+function go(n){
+  cur=Math.max(0,Math.min(pages.length-1,n));
+  pages[cur].scrollIntoView({behavior:'smooth',block:'center'});
+  navpg.textContent=String(cur+1).padStart(3,'0')+' / '+String(pages.length).padStart(3,'0');
+}
+document.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>go(+b.dataset.goto-1));
+document.getElementById('nav-toggle').onclick=()=>{
+  const c=nav.classList.toggle('collapsed');
+  document.getElementById('nav-arrow').textContent=c?'›':'‹';
+};
+addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();go(cur+1);}
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1);}
+  else if(e.key==='Home'){e.preventDefault();go(0);}
+  else if(e.key==='End'){e.preventDefault();go(pages.length-1);}
+});
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){
+  cur=+en.target.dataset.p-1; navpg.textContent=String(cur+1).padStart(3,'0')+' / '+String(pages.length).padStart(3,'0');
+}});},{threshold:.5});
+pages.forEach(p=>io.observe(p));
+
+// 应用用户逐一写的批注
+if(window.USER_CAPTIONS){
+  document.querySelectorAll('.cap[data-no]').forEach(el=>{
+    const txt=window.USER_CAPTIONS[el.dataset.no];
+    if(txt!==undefined && String(txt).trim()!==''){
+      const s=String(txt).trim();
+      const m=s.match(/^([^：:]+)[：:]([\s\S]*)$/);
+      if(m){
+        el.innerHTML='';
+        const meta=document.createElement('span'); meta.className='cap-meta'; meta.textContent=m[1].trim();
+        const d=document.createElement('span'); d.className='cap-desc'; d.textContent=m[2].trim();
+        el.appendChild(meta); el.appendChild(d);
+      } else {
+        const oldDesc=el.querySelector('.cap-desc');
+        if(oldDesc) oldDesc.textContent=s;
+        else { const d=document.createElement('span'); d.className='cap-desc'; d.textContent=s; el.appendChild(d); }
+      }
+    }
+  });
+}
+
+// 视口自适应缩放：在排版测量完成后执行，保证 1123x794 的版面不变形
+const book=document.querySelector('.book');
+function fitViewport(){
+  const avail=Math.max(320, innerWidth-(innerWidth>900?120:16));
+  const scale=Math.min(1, avail/1123);
+  book.style.zoom=String(scale);
+}
+fitViewport();
+addEventListener('resize',fitViewport);
+if(innerWidth<=900){ nav.classList.add('collapsed'); document.getElementById('nav-arrow').textContent='›'; }
+
+</script>
+</body></html>
